@@ -1198,6 +1198,341 @@ a[target="_blank"] {
         </tr>
     </table>
 </section>
+<!-- ================= ЛАБОРАТОРНА РОБОТА №4 ================= -->
+<section id="lab-4">
+    <table border="1" width="100%" cellpadding="16" cellspacing="0">
+        <tr valign="top">
+            <!-- Ліве меню розділів ЛР №4 -->
+            <td width="28%">
+                <h2>Зміст ЛР №4</h2>
+                <ul>
+                    <li><a href="#l4-meta">1. Тема, мета, місце розташування ЛР №4</a></li>
+                    <li><a href="#l4-t1">2. Завдання №1 (Чверть години, prompt/alert)</a></li>
+                    <li><a href="#l4-t2">3. Завдання №2 (Дні тижня, switch-case)</a></li>
+                    <li><a href="#l4-t3">4. Завдання №3 (Авторизація User1–User3)</a></li>
+                    <li><a href="#l4-t4-6">5. Завдання №4–№6 (Функції та методи масивів)</a></li>
+                    <li><a href="#l4-t7">6. Завдання №7 (Варіант 8: Вектори + Бульбашка)</a></li>
+                    <li><a href="#l4-t8">7. Завдання №8 (Двовимірний масив)</a></li>
+                    <li><a href="#l4-t9">8. Завдання №9 (Варіант 8: Будильник)</a></li>
+                    <li><a href="#l4-t10">9. Завдання №10 (Вікно авторизації у appWEB)</a></li>
+                    <li><a href="#l4-conclusions">10. Висновки до ЛР №4</a></li>
+                </ul>
+            </td>
+
+            <!-- Праве вікно виведення матеріалів ЛР №4 -->
+            <td width="72%">
+
+                <!-- 1. Тема, мета, посилання -->
+                <section id="l4-meta">
+                    <h2>1. Тема, мета, місце розташування ЛР №4</h2>
+
+                    <h3>Тема лабораторної роботи №4</h3>
+                    <p>
+                        ОСНОВИ JAVASCRIPT У HTML-ДОКУМЕНТІ. ШАБЛОННІ РЯДКИ. КЕРУВАННЯ ПОРЯДКОМ ОБЧИСЛЕНЬ.
+                        МАСИВИ. МЕТОДИ МАСИВІВ. ФУНКЦІЇ.
+                    </p>
+
+                    <h3>Мета лабораторної роботи №4</h3>
+                    <p>
+                        Придбати практичні навички роботи з конструкціями мови JS, масивами та функціями у JS-сценаріях.
+                        Реалізація програм засобами мови JAVASCRIPT.
+                    </p>
+
+                    <h3>Посилання на репозиторії та живі сторінки (GitHub Pages)</h3>
+                    <table border="1" width="100%" cellpadding="10" cellspacing="0">
+                        <thead>
+                        <tr>
+                            <th>Проєкт</th>
+                            <th>Посилання на репозиторій GitHub</th>
+                            <th>Посилання на живу сторінку (GitHub Pages)</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td><strong>Власний WEB-застосунок</strong><br>(Complex Studio — Quantum Form)</td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_appWEB-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_appWEB-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_appWEB-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_appWEB-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Звітний HTML-документ</strong><br>(Лабораторні роботи №1–4)</td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>WEB-застосунок із JS-завданнями</strong><br>(LR_IO-41_Smyk)</td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/LR_IO-41_Smyk" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/LR_IO-41_Smyk
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/LR_IO-41_Smyk/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/LR_IO-41_Smyk/
+                                </a>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 2. Завдання №1 -->
+                <section id="l4-t1">
+                    <h2>2. Завдання №1 (Парний варіант: визначення чверті години)</h2>
+                    <pre><code>function runTask1() {
+    const hour = prompt("Завдання 1. Введіть час у форматі год:хвил (наприклад, 10:30):", "10:15");
+    console.log(`Введене значення часу: ${hour}`);
+
+    if (hour === null || hour.trim() === "") {
+        alert("Введення часу скасовано або рядок порожній!");
+        return;
+    }
+
+    const match = hour.trim().match(/^(\d{1,2}):(\d{2})$/);
+    if (!match) {
+        alert("Помилка формату! Введіть час у вигляді год:хвил.");
+        return;
+    }
+
+    const hoursNum = Number(match[1]);
+    const minutesNum = Number(match[2]);
+    if (hoursNum &lt; 0 || hoursNum &gt; 23 || minutesNum &lt; 0 || minutesNum &gt; 59) {
+        alert("Некоректний час!");
+        return;
+    }
+
+    let quarterMessage = "";
+    if (minutesNum &lt;= 14) quarterMessage = "Перша чверть години";
+    else if (minutesNum &lt;= 29) quarterMessage = "Друга чверть години";
+    else if (minutesNum &lt;= 44) quarterMessage = "Третя чверть години";
+    else quarterMessage = "Четверта чверть години";
+
+    alert(`${hour} — ${quarterMessage}`);
+}</code></pre>
+                    <figure>
+                        <img src="images/lab4-task1.png" alt="Скріншот виконання Завдання 1 у Console" width="700">
+                        <figcaption>Рис. 4.1. Виконання Завдання №1 та виведення результату в Console</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 3. Завдання №2 -->
+                <section id="l4-t2">
+                    <h2>3. Завдання №2 (Парний варіант: дні тижня через switch-case)</h2>
+                    <pre><code>function runTask2() {
+    const day = prompt("Завдання 2. Введіть номер дня тижня від '1' до '7':", "3");
+    let finish;
+
+    switch (day) {
+        case "1": finish = "понеділок"; break;
+        case "2": finish = "вівторок"; break;
+        case "3": finish = "середа"; break;
+        case "4": finish = "четвер"; break;
+        case "5": finish = "п'ятниця"; break;
+        case "6": finish = "субота"; break;
+        case "7": finish = "неділя"; break;
+        default: finish = "Невірне значення дня тижня (очікувалось число від 1 до 7)";
+    }
+
+    console.log(`Введено day = '${day}' -&gt; finish = ${finish}`);
+}</code></pre>
+                    <figure>
+                        <img src="images/lab4-task2.png" alt="Скріншот виконання Завдання 2 у Console" width="700">
+                        <figcaption>Рис. 4.2. Результат виконання Завдання №2 у вкладці Console</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 4. Завдання №3 -->
+                <section id="l4-t3">
+                    <h2>4. Завдання №3 (Парний варіант: перевірка логіна та пароля User1–User3)</h2>
+                    <pre><code>function runTask3() {
+    const users = { User1: "pass111", User2: "pass222", User3: "pass333" };
+
+    let login = prompt("Завдання 3. Введіть логін (User1, User2 або User3):", "User1");
+    while (login === null || login.trim() === "") {
+        login = prompt("Логін не може бути порожнім! Введіть логін (User1, User2 або User3):");
+    }
+
+    console.log(`Введений логін користувача: ${login}`);
+
+    if (Object.prototype.hasOwnProperty.call(users, login)) {
+        const password = prompt(`Введіть пароль для ${login}:`);
+        if (password === users[login]) alert(`Hello, ${login}`);
+        else if (password === null || password === "") alert("Cancelled");
+        else alert("Wrong password");
+    } else {
+        alert("I don't know you");
+    }
+}</code></pre>
+                    <figure>
+                        <img src="images/lab4-task3.png" alt="Скріншот виконання Завдання 3 у Console" width="700">
+                        <figcaption>Рис. 4.3. Результат перевірки облікових записів у Завданні №3</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 5. Завдання №4–№6 -->
+                <section id="l4-t4-6">
+                    <h2>5. Завдання №4–№6 (Функції та методи масивів)</h2>
+                    <pre><code>// Завдання 4: getShippingMessage
+function getShippingMessage(country, price, deliveryFee) {
+    const totalPrice = price + deliveryFee;
+    return `Shipping to ${country} will cost ${totalPrice} credits`;
+}
+
+// Завдання 5: makeTransaction
+function makeTransaction(quantity, pricePerDroid, customerCredits) {
+    const totalPrice = quantity * pricePerDroid;
+    if (totalPrice &gt; customerCredits) {
+        return "Insufficient funds!";
+    }
+    return `You ordered ${quantity} droids worth ${totalPrice} credits!`;
+}
+
+// Завдання 6: makeArray
+function makeArray(firstArray, secondArray, maxLength) {
+    const combinedArray = firstArray.concat(secondArray);
+    return combinedArray.length &gt; maxLength ? combinedArray.slice(0, maxLength) : combinedArray;
+}</code></pre>
+                    <figure>
+                        <img src="images/lab4-task4-6.png" alt="Скріншот виконання Завдань 4-6 у Console" width="700">
+                        <figcaption>Рис. 4.4. Виведення результатів функцій Завдань №4–№6 у Console</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 6. Завдання №7 -->
+                <section id="l4-t7">
+                    <h2>6. Завдання №7 (Варіант 8: Спільний мінімум двох векторів та сортування бульбашкою)</h2>
+                    <pre><code>function findMinCommonElement(vec1, vec2) {
+    const common = vec1.filter((item) =&gt; vec2.includes(item));
+    return common.length === 0 ? null : Math.min(...common);
+}
+
+function bubbleSortAscending(arr) {
+    const sorted = [...arr];
+    for (let i = 0; i &lt; sorted.length - 1; i++) {
+        for (let j = 0; j &lt; sorted.length - 1 - i; j++) {
+            if (sorted[j] &gt; sorted[j + 1]) {
+                [sorted[j], sorted[j + 1]] = [sorted[j + 1], sorted[j]];
+            }
+        }
+    }
+    return sorted;
+}</code></pre>
+                    <figure>
+                        <img src="images/lab4-task7.png" alt="Скріншот виконання Завдання 7 у Console" width="700">
+                        <figcaption>Рис. 4.5. Пошук найменшого спільного елемента та сортування методом бульбашки</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 7. Завдання №8 -->
+                <section id="l4-t8">
+                    <h2>7. Завдання №8 (Двовимірний масив випадкових чисел)</h2>
+                    <pre><code>const firstElement = matrix[0][0];
+const lastRow = matrix[matrix.length - 1];
+const lastElement = lastRow[lastRow.length - 1];
+
+// Вставити 25 після другого елемента масиву
+matrix[0].splice(2, 0, 25);
+console.log("Оновлений двовимірний масив:", matrix);</code></pre>
+                    <figure>
+                        <img src="images/lab4-task8.png" alt="Скріншот виконання Завдання 8 у Console" width="700">
+                        <figcaption>Рис. 4.6. Робота з двовимірним масивом та вставка значення 25 у Console</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 8. Завдання №9 -->
+                <section id="l4-t9">
+                    <h2>8. Завдання №9 (Варіант 8: Програма-будильник)</h2>
+                    <p>
+                        Реалізовано інтерактивний будильник із відображенням поточного часу в реальному часі,
+                        вибором дати та часу спрацьовування, перемикачем увімкнення/вимкнення та візуальним/звуковим
+                        сповіщенням при настанні заданого моменту часу.
+                    </p>
+                    <figure>
+                        <img src="images/lab4-task9-alarm.png" alt="Скріншот роботи будильника" width="700">
+                        <figcaption>Рис. 4.7. Інтерфейс та спрацьовування програми-будильника (Варіант 8)</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 9. Завдання №10 -->
+                <section id="l4-t10">
+                    <h2>9. Завдання №10 (Вікно авторизації з валідацією у власному WEB-застосунку)</h2>
+                    <p>
+                        У власному вебзастосунку <strong>Complex Studio — Quantum Form</strong> (<code>appWEB</code>)
+                        додано модальне вікно авторизації (<code>#authModal</code>) з перевіркою обов'язковості полів,
+                        коректності формату електронної пошти (регулярний вираз) та надійності пароля (не менше 6 символів
+                        і наявність щонайменше однієї цифри).
+                    </p>
+                    <figure>
+                        <img src="images/lab4-task10-auth.png" alt="Скріншот вікна авторизації в appWEB" width="700">
+                        <figcaption>Рис. 4.8. Модальне вікно авторизації з перевіркою валідності даних у Complex Studio</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 10. Висновки -->
+                <section id="l4-conclusions">
+                    <h2>10. Висновки до лабораторної роботи №4</h2>
+                    <p>
+                        Під час виконання лабораторної роботи №4 було набуто практичних навичок програмування мовою
+                        <strong>JavaScript</strong> у середовищі браузера: опановано роботу з діалоговими методами
+                        <code>prompt()</code> та <code>alert()</code>, шаблонними рядками, умовними конструкціями
+                        <code>if...else</code> та <code>switch-case</code>, циклами, функціями та методами одновимірних
+                        і двовимірних масивів (<code>concat()</code>, <code>slice()</code>, <code>splice()</code>,
+                        <code>filter()</code>, <code>includes()</code>).
+                    </p>
+                    <p>
+                        Реалізовано інтерактивний компонент «Будильник» (Варіант 8) із використанням об'єкта <code>Date</code>
+                        та таймера <code>setInterval()</code>, а також інтегровано модальне вікно авторизації з клієнтською
+                        валідацією полів у власний вебзастосунок <strong>Complex Studio — Quantum Form</strong>.
+                    </p>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+            </td>
+        </tr>
+    </table>
+</section>
 
 </body>
 </html>
