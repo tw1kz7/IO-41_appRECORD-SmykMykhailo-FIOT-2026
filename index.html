@@ -1533,6 +1533,351 @@ console.log("Оновлений двовимірний масив:", matrix);</c
         </tr>
     </table>
 </section>
+<!-- ================= ЛАБОРАТОРНА РОБОТА №5 ================= -->
+<section id="lab-5">
+    <table border="1" width="100%" cellpadding="16" cellspacing="0">
+        <tr valign="top">
+            <!-- Ліве меню розділів ЛР №5 (згідно з орієнтовним макетом) -->
+            <td width="28%">
+                <h2>Зміст ЛР №5</h2>
+                <ul>
+                    <li><a href="#l5-meta">Тема. Мета. Місце розташування сайтів, звіту</a></li>
+                    <li>
+                        <strong>ЗАВДАННЯ №1 (Варіант №8)</strong>
+                        <ul>
+                            <li><a href="#l5-1-1">1.1 Об'єкт (Завд. 4, 8)</a></li>
+                            <li><a href="#l5-1-2">1.2 Методи об'єкта (Завд. 3, 8)</a></li>
+                            <li><a href="#l5-1-3">1.3 Масив об'єктів (Завд. 5, 8)</a></li>
+                            <li><a href="#l5-1-4">1.4 Деструктуризація (Завд. 1, 8, 10)</a></li>
+                            <li><a href="#l5-1-5">1.5 Callback-функції (Завд. 1, 8)</a></li>
+                            <li><a href="#l5-1-6">1.6 Стрілочні функції (Завд. 6, 8)</a></li>
+                            <li><a href="#l5-1-7">1.7 Стрілочні функції як колбеки (Завд. 2, 5, 8)</a></li>
+                            <li><a href="#l5-1-8">1.8 Перебираючі методи (Завд. 1, 4, 8)</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#l5-task2">ЗАВДАННЯ №2</a></li>
+                    <li><a href="#l5-conclusions">ВИСНОВКИ</a></li>
+                </ul>
+            </td>
 
+            <!-- Праве вікно виведення матеріалів ЛР №5 -->
+            <td width="72%">
+
+                <!-- Тема, мета, місце розташування -->
+                <section id="l5-meta">
+                    <h2>Тема. Мета. Місце розташування сайтів, звіту (ЛР №5)</h2>
+
+                    <h3>Тема лабораторної роботи №5</h3>
+                    <p>
+                        ОБ'ЄКТ. МЕТОДИ ОБ'ЄКТА. МАСИВ ОБ'ЄКТІВ. ДЕСТРУКТУРИЗАЦІЯ ОБ'ЄКТІВ.
+                        CALLBACK. СТРІЛОЧНІ ФУНКЦІЇ. СТРІЛОЧНІ ФУНКЦІЇ ЯК КОЛБЕКИ. ПЕРЕБИРАЮЧІ МЕТОДИ МАСИВУ.
+                    </p>
+
+                    <h3>Мета лабораторної роботи №5</h3>
+                    <p>
+                        Придбати практичні навички роботи з об'єктами, методами об'єктів, масивами об'єктів,
+                        деструктуризацією об'єктів, callback-функціями, стрілочними функціями, стрілочними
+                        функціями як колбеками, перебираючими методами масиву.
+                    </p>
+
+                    <h3>Посилання на репозиторії та живі сторінки (GitHub Pages)</h3>
+                    <table border="1" width="100%" cellpadding="10" cellspacing="0">
+                        <thead>
+                        <tr>
+                            <th>Проєкт</th>
+                            <th>Посилання на репозиторій GitHub</th>
+                            <th>Посилання на живу сторінку (GitHub Pages)</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td><strong>Власний WEB-застосунок</strong><br>(Complex Studio — Quantum Form)</td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_appWEB-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_appWEB-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_appWEB-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_appWEB-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Звітний HTML-документ</strong><br>(Лабораторні роботи №1–5)</td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>WEB-застосунок із JS-завданнями</strong><br>(LR_IO-41_Smyk — <code>js/lesson-5.js</code>)</td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/LR_IO-41_Smyk" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/LR_IO-41_Smyk
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/LR_IO-41_Smyk/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/LR_IO-41_Smyk/
+                                </a>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 1.1 Об'єкт -->
+                <section id="l5-1-1">
+                    <h2>1.1. Об'єкт (Варіант №8: Завдання 4, 8)</h2>
+                    <pre><code>/* Завдання 4(а). Визначення кількості властивостей через Object.keys() */
+const book = {
+    title: "Quantum Computing: An Applied Approach",
+    author: "Jack D. Hidary",
+    year: 2021,
+    genre: "Computer Science",
+    pages: 382,
+    language: "English"
+};
+console.log("Кількість властивостей:", Object.keys(book).length);
+
+/* Завдання 4(б). Доступ до властивостей через крапку та квадратні дужки */
+const userObj = { name: "Михайло Смик", email: "smykmsha@gmail.com", phone: "+380991234567", city: "Київ" };
+console.log(userObj.name, userObj["email"]);
+
+/* Завдання 8. Динамічний доступ до властивостей */
+const employee = { name: "Олександр Коваленко", position: "Frontend Developer", salary: 45000 };
+const propertyName = "position";
+console.log(employee[propertyName]);</code></pre>
+                    <figure>
+                        <img src="images/lab5-1-1-object.png" alt="Скріншот виконання 1.1 Об'єкт у Console" width="700">
+                        <figcaption>Рис. 5.1. Результати виконання підтеми 1.1 «Об'єкт» у вкладці Console</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 1.2 Методи об'єкта -->
+                <section id="l5-1-2">
+                    <h2>1.2. Методи об'єкта (Варіант №8: Завдання 3, 8)</h2>
+                    <pre><code>/* Завдання 3. Отримання пар «ключ-значення» через Object.entries() */
+const car = { brand: "Tesla", model: "Model 3", year: 2024, color: "Midnight Silver" };
+console.log(Object.entries(car));
+
+/* Завдання 8. Поверхнева копія об'єкта через Object.assign() */
+const product = { name: "Quantum Form Pro License", price: 2500, category: "Software" };
+const productCopy = Object.assign({}, product);
+productCopy.price = 3200;
+console.log("Оригінал:", product, "Копія:", productCopy);</code></pre>
+                    <figure>
+                        <img src="images/lab5-1-2-methods.png" alt="Скріншот виконання 1.2 Методи об'єкта" width="700">
+                        <figcaption>Рис. 5.2. Результати виконання підтеми 1.2 «Методи об'єкта» у Console</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 1.3 Масив об'єктів -->
+                <section id="l5-1-3">
+                    <h2>1.3. Масив об'єктів (Варіант №8: Завдання 5, 8)</h2>
+                    <pre><code>/* Завдання 5. Видалення останнього об'єкта масиву через pop() */
+const employees = [
+    { id: 1, name: "Ірина Мельник", position: "UI/UX Designer" },
+    { id: 2, name: "Дмитро Бондар", position: "Backend Engineer" },
+    { id: 3, name: "Олег Ткаченко", position: "QA Engineer" }
+];
+employees.pop();
+
+/* Завдання 8. Обчислення загальної вартості товарів через цикл for...of */
+const warehouseProducts = [
+    { name: "Ноутбук", price: 32000, quantity: 4 },
+    { name: "Монітор 27\"", price: 11500, quantity: 6 },
+    { name: "Механічна клавіатура", price: 3400, quantity: 10 }
+];
+let totalWarehouseCost = 0;
+for (const item of warehouseProducts) {
+    totalWarehouseCost += item.price * item.quantity;
+}
+console.log("Загальна вартість:", totalWarehouseCost);</code></pre>
+                    <figure>
+                        <img src="images/lab5-1-3-array-objects.png" alt="Скріншот виконання 1.3 Масив об'єктів" width="700">
+                        <figcaption>Рис. 5.3. Результати виконання підтеми 1.3 «Масив об'єктів» у Console</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 1.4 Деструктуризація -->
+                <section id="l5-1-4">
+                    <h2>1.4. Деструктуризація об'єктів (Варіант №8: Завдання 1, 8, 10)</h2>
+                    <pre><code>/* Завдання 1. Базова деструктуризація об'єкта */
+const studentObj = { name: "Михайло", age: 19, group: "ІО-41", course: 2 };
+const { name, age, group, course } = studentObj;
+
+/* Завдання 8. Деструктуризація параметрів функції зі значенням за замовчуванням */
+function createUser({ name, email, role = "user" }) {
+    return { name, email, role };
+}
+
+/* Завдання 10. Вкладена деструктуризація об'єкта відповіді сервера з перейменуванням */
+const {
+    status: responseStatus,
+    data: { user: { name: responseUserName, email: responseUserEmail, address: { city: responseUserCity } } }
+} = response;</code></pre>
+                    <figure>
+                        <img src="images/lab5-1-4-destructuring.png" alt="Скріншот виконання 1.4 Деструктуризація" width="700">
+                        <figcaption>Рис. 5.4. Результати виконання підтеми 1.4 «Деструктуризація об'єктів» у Console</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 1.5 Callback-функції -->
+                <section id="l5-1-5">
+                    <h2>1.5. Callback-функції (Варіант №8: Завдання 1, 8)</h2>
+                    <pre><code>/* Завдання 1. Передача функції як аргументу */
+function processValue(value, callback) { return callback(value); }
+function multiplyByTwo(num) { return num * 2; }
+console.log(processValue(18, multiplyByTwo));
+
+/* Завдання 8. Передача квадрата числа у callback */
+function getSquareWithCallback(num, callback) {
+    callback(num * num);
+}
+getSquareWithCallback(8, (res) =&gt; console.log(`Результат: ${res}. Обчислення завершено`));</code></pre>
+                    <figure>
+                        <img src="images/lab5-1-5-callback.png" alt="Скріншот виконання 1.5 Callback-функції" width="700">
+                        <figcaption>Рис. 5.5. Результати виконання підтеми 1.5 «Callback-функції» у Console</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 1.6 Стрілочні функції -->
+                <section id="l5-1-6">
+                    <h2>1.6. Стрілочні функції (Варіант №8: Завдання 6, 8)</h2>
+                    <pre><code>/* Завдання 6. Стрілочна функція без параметрів showDate */
+const showDate = () =&gt; new Date().toLocaleString("uk-UA");
+console.log(showDate());
+
+/* Завдання 8. Стрілочна функція з кількома інструкціями calculateArea */
+const calculateArea = (length, width) =&gt; {
+    const area = length * width;
+    const perimeter = 2 * (length + width);
+    return { area, perimeter };
+};
+console.log(calculateArea(5, 8));</code></pre>
+                    <figure>
+                        <img src="images/lab5-1-6-arrow.png" alt="Скріншот виконання 1.6 Стрілочні функції" width="700">
+                        <figcaption>Рис. 5.6. Результати виконання підтеми 1.6 «Стрілочні функції» у Console</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 1.7 Стрілочні функції як колбеки -->
+                <section id="l5-1-7">
+                    <h2>1.7. Стрілочні функції як колбеки (Варіант №8: Завдання 2, 5, 8)</h2>
+                    <pre><code>/* Завдання 2. Математичні операції через стрілочні колбеки */
+const calculate = (a, b, operation) =&gt; operation(a, b);
+console.log(calculate(18, 8, (x, y) =&gt; x + y));
+console.log(calculate(18, 8, (x, y) =&gt; x - y));
+console.log(calculate(18, 8, (x, y) =&gt; x * y));
+
+/* Завдання 5. Обробник події click через стрілочну функцію */
+l5ClickBtn.addEventListener("click", () =&gt; {
+    console.log("Кнопку натиснуто!");
+});
+
+/* Завдання 8. Таймер setInterval на 5 повторень та зупинка clearInterval */
+let counter = 0;
+const timerId = setInterval(() =&gt; {
+    counter += 1;
+    console.log(`Лічильник повторень: ${counter} / 5`);
+    if (counter &gt;= 5) clearInterval(timerId);
+}, 1000);</code></pre>
+                    <figure>
+                        <img src="images/lab5-1-7-arrow-callbacks.png" alt="Скріншот виконання 1.7 Стрілочні функції як колбеки" width="700">
+                        <figcaption>Рис. 5.7. Результати виконання підтеми 1.7 «Стрілочні функції як колбеки»</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 1.8 Перебираючі методи масиву -->
+                <section id="l5-1-8">
+                    <h2>1.8. Перебираючі методи масиву (Варіант №8: Завдання 1, 4, 8)</h2>
+                    <pre><code>/* Завдання 1. Перебір масиву об'єктів за допомогою forEach() */
+studentsList.forEach((student) =&gt; {
+    console.log(`Студент: ${student.name}, вік: ${student.age}, група: ${student.group}`);
+});
+
+/* Завдання 4. Пошук користувача за id за допомогою find() */
+const foundUser = usersArray.find((user) =&gt; user.id === 108);
+
+/* Завдання 8. Обчислення загальної вартості товарів за допомогою reduce() */
+const totalStoreSum = storeProducts.reduce((acc, item) =&gt; acc + item.price * item.quantity, 0);
+console.log("Загальна вартість (reduce):", totalStoreSum);</code></pre>
+                    <figure>
+                        <img src="images/lab5-1-8-array-methods.png" alt="Скріншот виконання 1.8 Перебираючі методи масиву" width="700">
+                        <figcaption>Рис. 5.8. Результати виконання підтеми 1.8 «Перебираючі методи масиву»</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- Завдання №2 -->
+                <section id="l5-task2">
+                    <h2>ЗАВДАННЯ №2. Оформлення звітного HTML-документа згідно з макетом ЛР №5</h2>
+                    <p>
+                        Відповідно до орієнтовного макета до лабораторної роботи №5 у звітному HTML-документі
+                        (<code>IO-41_appRECORD-SmykMykhailo-FIOT-2026</code>) сформовано навігаційну структуру
+                        по всіх підтемах (<code>1.1 Об'єкт</code> — <code>1.8 Перебираючі методи</code>), розміщено
+                        посилання на репозиторії та живі сторінки GitHub Pages, програмний код із коментарями умов
+                        завдань, скріншоти роботи скриптів у консолі браузера та висновки.
+                    </p>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- Висновки -->
+                <section id="l5-conclusions">
+                    <h2>ВИСНОВКИ</h2>
+                    <p>
+                        Під час виконання лабораторної роботи №5 було набуто практичних навичок створення та модифікації
+                        об'єктів у JavaScript, використання вбудованих статичних методів <code>Object.keys()</code>,
+                        <code>Object.entries()</code> та <code>Object.assign()</code>, а також роботи з масивами об'єктів.
+                    </p>
+                    <p>
+                        Опановано синтаксис деструктуризації об'єктів (включно з вкладеною деструктуризацією,
+                        перейменуванням змінних і значеннями за замовчуванням у параметрах функцій), принципи побудови
+                        callback-функцій і стрілочних функцій, а також застосування сучасних перебираючих методів
+                        масивів (<code>forEach()</code>, <code>find()</code>, <code>reduce()</code>) для пошуку й агрегації даних.
+                    </p>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+            </td>
+        </tr>
+    </table>
+</section>
 </body>
 </html>
