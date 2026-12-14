@@ -782,52 +782,418 @@ a[target="_blank"] {
 
 <br>
 
-<!-- Заглушки для наступних лабораторних робіт -->
+<!-- ================= ЛАБОРАТОРНА РОБОТА №3 ================= -->
 <section id="lab-3">
-    <table border="1" width="100%" cellpadding="14" cellspacing="0">
-        <tr>
-            <td>
-                <h2>Лабораторна робота №3</h2>
-                <p>Матеріали лабораторної роботи №3 будуть додані після її виконання. <a href="#top">&uarr; На початок</a></p>
+    <table border="1" width="100%" cellpadding="16" cellspacing="0">
+        <tr valign="top">
+            <!-- Ліве меню розділів ЛР №3 -->
+            <td width="28%">
+                <h2>Зміст ЛР №3</h2>
+                <ul>
+                    <li><a href="#l3-meta">1. Тема, мета, місце розташування ЛР №3</a></li>
+                    <li><a href="#l3-task1">2. Завдання №1. Тип макету, скріншот та код головної сторінки</a></li>
+                    <li>
+                        <a href="#l3-task2">3. Завдання №2. Верстка за допомогою таблиць і плаваючих блоків</a>
+                        <ul>
+                            <li><a href="#l3-t2-fixed-table">3.1. Фіксована таблична верстка (Варіант 8)</a></li>
+                            <li><a href="#l3-t2-fluid-table">3.2. Гумова таблична верстка (Варіант 8)</a></li>
+                            <li><a href="#l3-t2-fixed-block">3.3. Фіксована блокова верстка (Варіант 9)</a></li>
+                            <li><a href="#l3-t2-fluid-block">3.4. Гумова блокова верстка (Варіант 9)</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="#l3-task3">4. Завдання №3. Верстка засобами CSS та FLEXBOX (Варіант 8)</a>
+                        <ul>
+                            <li><a href="#l3-t3-view">4.1. Зовнішній вигляд сторінки</a></li>
+                            <li><a href="#l3-t3-html">4.2. HTML-код сторінки</a></li>
+                            <li><a href="#l3-t3-css">4.3. CSS-код сторінки</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#l3-adaptive">5. Адаптивна верстка та логічні оператори</a></li>
+                    <li><a href="#l3-conclusions">6. Висновки до ЛР №3</a></li>
+                </ul>
             </td>
-        </tr>
-    </table>
-</section>
 
-<br>
+            <!-- Праве вікно виведення матеріалів ЛР №3 -->
+            <td width="72%">
 
-<section id="lab-4">
-    <table border="1" width="100%" cellpadding="14" cellspacing="0">
-        <tr>
-            <td>
-                <h2>Лабораторна робота №4</h2>
-                <p>Матеріали лабораторної роботи №4 будуть додані після її виконання. <a href="#top">&uarr; На початок</a></p>
-            </td>
-        </tr>
-    </table>
-</section>
+                <!-- 1. Тема, мета, місце розташування -->
+                <section id="l3-meta">
+                    <h2>1. Тема, мета, місце розташування ЛР №3</h2>
 
-<br>
+                    <h3>Тема лабораторної роботи №3</h3>
+                    <p>
+                        ВЕРСТКА HTML-ДОКУМЕНТУ. БЛОКОВА ВЕРСТКА. ВЕРСТКА ЗАСОБАМИ CSS та FLEXBOX.
+                        АДАПТИВНА ВЕРСТКА. МЕДІА-ЗАПИТИ. МЕТАТЕГ VIEWPORT.
+                    </p>
 
-<section id="lab-5">
-    <table border="1" width="100%" cellpadding="14" cellspacing="0">
-        <tr>
-            <td>
-                <h2>Лабораторна робота №5</h2>
-                <p>Матеріали лабораторної роботи №5 будуть додані після її виконання. <a href="#top">&uarr; На початок</a></p>
-            </td>
-        </tr>
-    </table>
-</section>
+                    <h3>Мета лабораторної роботи №3</h3>
+                    <p>
+                        Придбати практичні навички роботи верстки сторінок засобами CSS, верстки на основі плаваючих елементів,
+                        з'ясувати переваги та недоліки типів макетів вебсторінок; придбати практичні навички роботи верстки
+                        сторінок засобами CSS та FLEXBOX, а також створення адаптивної верстки за допомогою медіа-запитів.
+                    </p>
 
-<br>
+                    <h3>Посилання на репозиторії та живі сторінки (GitHub Pages)</h3>
+                    <table border="1" width="100%" cellpadding="10" cellspacing="0">
+                        <thead>
+                        <tr>
+                            <th>Проєкт</th>
+                            <th>Посилання на репозиторій GitHub</th>
+                            <th>Посилання на живу сторінку (GitHub Pages)</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td><strong>Власний WEB-застосунок</strong><br>(Complex Studio — Quantum Form)</td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_appWEB-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_appWEB-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_appWEB-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_appWEB-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Звітний HTML-документ</strong><br>(Лабораторні роботи №1–3)</td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Самостійні роботи</strong><br>(INDEPENDENT)</td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_INDEPENDENT-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_INDEPENDENT-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_INDEPENDENT-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_INDEPENDENT-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
 
-<section id="lab-6">
-    <table border="1" width="100%" cellpadding="14" cellspacing="0">
-        <tr>
-            <td>
-                <h2>Лабораторна робота №6</h2>
-                <p>Матеріали лабораторної роботи №6 будуть додані після її виконання. <a href="#top">&uarr; На початок</a></p>
+                <hr>
+
+                <!-- 2. Завдання №1 -->
+                <section id="l3-task1">
+                    <h2>2. Завдання №1. Тип макету, скріншот та код головної сторінки</h2>
+                    <p>
+                        <strong>Тип макета власного сайту:</strong> <em>адаптивно-комбінований макет</em>. Основний контейнер
+                        має обмеження максимальної ширини (<code>width: min(1160px, 92%)</code>), усередині застосовано
+                        сітки <strong>CSS Grid</strong> та <strong>Flexbox</strong>, відносні одиниці (<code>%</code>, <code>em</code>,
+                        <code>rem</code>, <code>vw</code>, <code>vh</code>), адаптивне бургер-меню та три основні брейкпоінти
+                        (десктоп, планшет, смартфон).
+                    </p>
+                    <p>
+                        <strong>Організація файлової структури <code>appWEB</code>:</strong> HTML-сторінки (<code>index.html</code>,
+                        <code>logic.html</code>) розміщено в корені проєкту, таблиці стилів винесено в директорію <code>css/style.css</code>,
+                        а скрипти інтерактивної навігації — в <code>js/main.js</code>.
+                    </p>
+
+                    <h3>Скріншот головної сторінки власного сайту:</h3>
+                    <figure>
+                        <img src="images/lab3-appweb.png" alt="Скріншот оновленої головної сторінки Complex Studio" width="700">
+                        <figcaption>Рис. 3.1. Зовнішній вигляд головної сторінки Complex Studio — Quantum Form</figcaption>
+                    </figure>
+
+                    <h3>HTML-код навігації та бургер-меню (<code>appWEB/index.html</code>):</h3>
+                    <pre><code>&lt;header class="site-header" id="home"&gt;
+    &lt;div class="container header-inner"&gt;
+        &lt;a href="#home" class="brand-logo"&gt;COMPLEX STUDIO&lt;/a&gt;
+
+        &lt;button class="burger-btn" id="burgerBtn" type="button" aria-label="Toggle navigation menu" aria-expanded="false"&gt;
+            &lt;span class="burger-line"&gt;&lt;/span&gt;
+            &lt;span class="burger-line"&gt;&lt;/span&gt;
+            &lt;span class="burger-line"&gt;&lt;/span&gt;
+        &lt;/button&gt;
+
+        &lt;nav class="main-nav" id="mainNav" aria-label="Primary Navigation"&gt;
+            &lt;ul class="nav-list"&gt;
+                &lt;li&gt;&lt;a href="#home"&gt;HOME&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#about"&gt;ABOUT US&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#project"&gt;PROJECT&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#technology"&gt;TECHNOLOGY&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="#contact"&gt;CONTACT US&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href="logic.html" class="nav-highlight"&gt;BUSINESS LOGIC&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/nav&gt;
+    &lt;/div&gt;
+&lt;/header&gt;</code></pre>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 3. Завдання №2 -->
+                <section id="l3-task2">
+                    <h2>3. Завдання №2. Верстка за допомогою таблиць і плаваючих блоків</h2>
+                    <p>Номер у списку групи: <strong>18</strong> $\rightarrow$ таблична верстка: <strong>Варіант 8</strong>, блокова верстка на <code>float</code>: <strong>Варіант 9</strong>.</p>
+
+                    <!-- 3.1. Фіксована таблична верстка (Варіант 8) -->
+                    <div id="l3-t2-fixed-table">
+                        <h3>3.1. Фіксована таблична верстка (Варіант 8, ширина 520px)</h3>
+                        <div style="overflow-x: auto; margin: 14px 0;">
+                            <table style="width: 520px; border-collapse: collapse; text-align: center; font-weight: bold; color: #000;">
+                                <tr>
+                                    <td colspan="3" style="height: 56px; background: #facc15; border: 2px solid #333; text-align: left; padding-left: 16px;">
+                                        <span style="display: inline-block; width: 160px; height: 26px; background: #fff; border: 1px solid #333; text-align: center; line-height: 26px;">1</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td rowspan="3" style="width: 130px; height: 260px; background: #2563eb; color: #fff; border: 2px solid #333;">2</td>
+                                    <td colspan="2" style="height: 36px; background: #ef4444; color: #fff; border: 2px solid #333;">Верхня панель</td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 250px; height: 188px; background: #ffffff; border: 2px solid #333;">3</td>
+                                    <td rowspan="2" style="width: 140px; background: #2563eb; color: #fff; border: 2px solid #333;">4</td>
+                                </tr>
+                                <tr>
+                                    <td style="height: 36px; background: #ef4444; color: #fff; border: 2px solid #333;">Нижня панель</td>
+                                </tr>
+                                <tr>
+                                    <td colspan="3" style="height: 50px; background: #facc15; border: 2px solid #333;">5</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <pre><code>&lt;table class="fixed-table-v8"&gt;
+    &lt;tr&gt;&lt;td colspan="3" class="hdr"&gt;&lt;div class="logo-box"&gt;1&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td rowspan="3" class="col-left"&gt;2&lt;/td&gt;
+        &lt;td colspan="2" class="bar-red"&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td class="col-center"&gt;3&lt;/td&gt;
+        &lt;td rowspan="2" class="col-right"&gt;4&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;&lt;td class="bar-red"&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td colspan="3" class="ftr"&gt;5&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+/* CSS: .fixed-table-v8 { width: 520px; border-collapse: collapse; } */</code></pre>
+                    </div>
+
+                    <!-- 3.2. Гумова таблична верстка (Варіант 8) -->
+                    <div id="l3-t2-fluid-table">
+                        <h3>3.2. Гумова таблична верстка (Варіант 8, ширина 100%)</h3>
+                        <div style="margin: 14px 0;">
+                            <table style="width: 100%; border-collapse: collapse; text-align: center; font-weight: bold; color: #000;">
+                                <tr>
+                                    <td colspan="3" style="height: 56px; background: #facc15; border: 2px solid #333; text-align: left; padding-left: 3%;">
+                                        <span style="display: inline-block; width: 32%; height: 26px; background: #fff; border: 1px solid #333; text-align: center; line-height: 26px;">1</span>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td rowspan="3" style="width: 24%; height: 240px; background: #2563eb; color: #fff; border: 2px solid #333;">2</td>
+                                    <td colspan="2" style="height: 34px; background: #ef4444; color: #fff; border: 2px solid #333;">Верхня панель</td>
+                                </tr>
+                                <tr>
+                                    <td style="width: 50%; height: 172px; background: #ffffff; border: 2px solid #333;">3</td>
+                                    <td rowspan="2" style="width: 26%; background: #2563eb; color: #fff; border: 2px solid #333;">4</td>
+                                </tr>
+                                <tr>
+                                    <td style="height: 34px; background: #ef4444; color: #fff; border: 2px solid #333;">Нижня панель</td>
+                                </tr>
+                                <tr>
+                                    <td colspan="3" style="height: 50px; background: #facc15; border: 2px solid #333;">5</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <pre><code>/* CSS для гумової табличної верстки (Варіант 8) */
+.fluid-table-v8 { width: 100%; border-collapse: collapse; }
+.fluid-table-v8 .col-left { width: 24%; }
+.fluid-table-v8 .col-center { width: 50%; }
+.fluid-table-v8 .col-right { width: 26%; }</code></pre>
+                    </div>
+
+                    <!-- 3.3. Фіксована блокова верстка (Варіант 9) -->
+                    <div id="l3-t2-fixed-block">
+                        <h3>3.3. Фіксована блокова верстка на плаваючих елементах <code>float</code> (Варіант 9, ширина 520px)</h3>
+                        <div style="overflow-x: auto; margin: 14px 0;">
+                            <div style="width: 520px; border: 2px solid #333; font-weight: bold; text-align: center; color: #000;">
+                                <div style="height: 54px; line-height: 54px; background: #facc15; border-bottom: 2px solid #333;">1</div>
+                                <div style="overflow: hidden;">
+                                    <div style="float: left; width: 130px; height: 220px; line-height: 220px; background: #2563eb; color: #fff; border-right: 2px solid #333;">2</div>
+                                    <div style="float: left; width: 256px; height: 220px; line-height: 220px; background: #ffffff;">3</div>
+                                    <div style="float: right; width: 130px; height: 220px; line-height: 220px; background: #2563eb; color: #fff; border-left: 2px solid #333;">4</div>
+                                </div>
+                                <div style="clear: both; height: 50px; line-height: 50px; background: #facc15; border-top: 2px solid #333;">5</div>
+                            </div>
+                        </div>
+                        <pre><code>&lt;div class="fixed-wrap-v9"&gt;
+    &lt;div class="b1"&gt;1&lt;/div&gt;
+    &lt;div class="b2"&gt;2&lt;/div&gt;
+    &lt;div class="b3"&gt;3&lt;/div&gt;
+    &lt;div class="b4"&gt;4&lt;/div&gt;
+    &lt;div class="b5"&gt;5&lt;/div&gt;
+&lt;/div&gt;
+/* CSS:
+.fixed-wrap-v9 { width: 520px; }
+.b2 { float: left; width: 130px; height: 220px; }
+.b3 { float: left; width: 260px; height: 220px; }
+.b4 { float: right; width: 130px; height: 220px; }
+.b5 { clear: both; height: 50px; } */</code></pre>
+                    </div>
+
+                    <!-- 3.4. Гумова блокова верстка (Варіант 9) -->
+                    <div id="l3-t2-fluid-block">
+                        <h3>3.4. Гумова блокова верстка на плаваючих елементах <code>float</code> (Варіант 9, ширина 100%)</h3>
+                        <div style="margin: 14px 0;">
+                            <div style="width: 100%; border: 2px solid #333; font-weight: bold; text-align: center; color: #000;">
+                                <div style="height: 54px; line-height: 54px; background: #facc15; border-bottom: 2px solid #333;">1</div>
+                                <div style="overflow: hidden;">
+                                    <div style="float: left; width: 25%; height: 220px; line-height: 220px; background: #2563eb; color: #fff; border-right: 2px solid #333;">2</div>
+                                    <div style="float: left; width: 50%; height: 220px; line-height: 220px; background: #ffffff;">3</div>
+                                    <div style="float: left; width: 25%; height: 220px; line-height: 220px; background: #2563eb; color: #fff; border-left: 2px solid #333;">4</div>
+                                </div>
+                                <div style="clear: both; height: 50px; line-height: 50px; background: #facc15; border-top: 2px solid #333;">5</div>
+                            </div>
+                        </div>
+                        <pre><code>/* CSS для гумової блокової верстки (Варіант 9) */
+.fluid-wrap-v9 { width: 100%; }
+.fluid-wrap-v9 .b2 { float: left; width: 25%; height: 220px; }
+.fluid-wrap-v9 .b3 { float: left; width: 50%; height: 220px; }
+.fluid-wrap-v9 .b4 { float: left; width: 25%; height: 220px; }
+.fluid-wrap-v9 .b5 { clear: both; height: 50px; }</code></pre>
+                    </div>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 4. Завдання №3 FLEXBOX -->
+                <section id="l3-task3">
+                    <h2>4. Завдання №3. Верстка засобами CSS та FLEXBOX (Варіант 8)</h2>
+
+                    <div id="l3-t3-view">
+                        <h3>4.1. Зовнішній вигляд сторінки (Flexbox, Варіант 8)</h3>
+                        <figure>
+                            <img src="images/lab3-flexbox.png" alt="Скріншот сторінки виконаної за технологією Flexbox (Варіант 8)" width="700">
+                            <figcaption>Рис. 3.2. Результат верстки сторінки «Школа програмування» за допомогою CSS Flexbox</figcaption>
+                        </figure>
+                    </div>
+
+                    <div id="l3-t3-html">
+                        <h3>4.2. HTML-код Flexbox-сторінки (<code>task3-flexbox.html</code>)</h3>
+                        <pre><code>&lt;section class="fx-courses" id="forms"&gt;
+    &lt;div class="fx-container"&gt;
+        &lt;h2 class="fx-courses__title"&gt;ПОПУЛЯРНІ НАПРЯМКИ&lt;br&gt;&lt;span&gt;КУРСІВ ПРОГРАМУВАННЯ&lt;/span&gt;&lt;/h2&gt;
+        &lt;div class="fx-cards"&gt;
+            &lt;article class="fx-card"&gt;
+                &lt;div class="fx-card__top"&gt;
+                    &lt;span class="fx-lang fx-lang--js"&gt;JS&lt;/span&gt;
+                    &lt;span class="fx-tag"&gt;Complex&lt;/span&gt;
+                &lt;/div&gt;
+                &lt;h3&gt;JAVASCRIPT&lt;/h3&gt;
+                &lt;p class="fx-subtitle"&gt;Комплексний курс&lt;/p&gt;
+                &lt;ul&gt;
+                    &lt;li&gt;Стартовий рівень: початківець&lt;/li&gt;
+                    &lt;li&gt;Тривалість: 5-11 місяців&lt;/li&gt;
+                    &lt;li&gt;Ціна: від 14500 грн.&lt;/li&gt;
+                &lt;/ul&gt;
+                &lt;div class="fx-card__footer"&gt;Залишилось 3 місця&lt;/div&gt;
+            &lt;/article&gt;
+            &lt;!-- Аналогічні картки JAVA та PYTHON --&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+                    </div>
+
+                    <div id="l3-t3-css">
+                        <h3>4.3. CSS-код Flexbox-сторінки (<code>task3-flexbox.css</code>)</h3>
+                        <pre><code>.fx-header__inner,
+.fx-hero__inner,
+.fx-reviews__inner,
+.fx-cards,
+.fx-footer__inner {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.fx-cards {
+    gap: 24px;
+}
+
+.fx-card {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 24px;
+}</code></pre>
+                    </div>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 5. Адаптивна верстка -->
+                <section id="l3-adaptive">
+                    <h2>5. Адаптивна верстка (Десктоп, Планшет, Мобільна) та логічні оператори</h2>
+                    <ul>
+                        <li><strong>Десктопна версія (<code>only screen and (min-width: 1025px)</code>):</strong> двоколонкова сітка в блоках Hero, About, Project та Contact; горизонтальне меню навігації в один рядок; повнорозмірна висота першого екрана <code>76vh</code>.</li>
+                        <li><strong>Планшетна версія (<code>only screen and (min-width: 768px) and (max-width: 1024px)</code>):</strong> логічний оператор <code>and</code> об'єднує межі планшета; Hero та контактна форма перебудовуються в одну колонку, зменшуються інтервали між пунктами меню.</li>
+                        <li><strong>Мобільна версія (<code>only screen and (max-width: 767px)</code>):</strong> активується компактне бургер-меню (<code>.burger-btn</code>), усі багатоколонкові блоки переходять у одноколонковий потік, кнопки розтягуються на <code>100%</code> ширини екрана.</li>
+                        <li><strong>Додаткові логічні оператори (<code>,</code> та <code>not</code>):</strong> використано перелік умов через кому (логічне «АБО») для альбомної орієнтації мобільних пристроїв (<code>orientation: landscape</code>) та заперечення <code>not</code>.</li>
+                    </ul>
+
+                    <pre><code>@media only screen and (min-width: 1025px) {
+    .hero-grid { grid-template-columns: 1.15fr 0.95fr; gap: 3rem; }
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+    .hero-grid, .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+@media only screen and (max-width: 767px) {
+    .burger-btn { display: flex; }
+    .hero-grid, .two-col, .contact-grid { grid-template-columns: 1fr; }
+}
+
+@media only screen and (max-height: 500px) and (orientation: landscape),
+       not all and (min-resolution: 1dppx) {
+    .hero-section { min-height: auto; padding: 2rem 0; }
+}</code></pre>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 6. Висновки -->
+                <section id="l3-conclusions">
+                    <h2>6. Висновки до лабораторної роботи №3</h2>
+                    <p>
+                        Під час виконання лабораторної роботи №3 було досліджено особливості фіксованої, гумової та адаптивної
+                        верстки вебсторінок. На практиці реалізовано фіксовані та гумові макети за допомогою HTML-таблиць
+                        (Варіант 8) і плаваючих блоків <code>float</code> (Варіант 9), а також зверстано адаптивну сторінку
+                        за сучасною технологією <strong>CSS Flexbox</strong> (Варіант 8).
+                    </p>
+                    <p>
+                        Вдосконалено структуру власного вебзастосунку <strong>Complex Studio — Quantum Form</strong>:
+                        впорядковано файлову структуру (<code>css/</code>, <code>js/</code>), додано інтерактивне бургер-меню,
+                        анімації, відносні одиниці вимірювання та медіа-запити з логічними операторами для десктопної, планшетної
+                        й мобільної версій. Також додано медіа-запити до звітного HTML-документа.
+                    </p>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
             </td>
         </tr>
     </table>
