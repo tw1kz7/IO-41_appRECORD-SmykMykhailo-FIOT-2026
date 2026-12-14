@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Звітний HTML-документ | ІО-41 Смик Михайло</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -30,7 +31,7 @@
     <table border="1" width="100%" cellpadding="10" cellspacing="0">
         <tr align="center">
             <td><strong><a href="#lab-1">Лабораторна робота №1</a></strong></td>
-            <td><a href="#lab-2">Лабораторна робота №2</a></td>
+            <td><strong><a href="#lab-2">Лабораторна робота №2</a></strong></td>
             <td><a href="#lab-3">Лабораторна робота №3</a></td>
             <td><a href="#lab-4">Лабораторна робота №4</a></td>
             <td><a href="#lab-5">Лабораторна робота №5</a></td>
@@ -110,8 +111,8 @@
 
                     <h3>Мета лабораторної роботи №1</h3>
                     <p>
-                        Придбати практичні навички роботи  з GitHub, репозиторіями, HTML-документом, таблицями, , зображеннями, посиланнями, списками, формами
-                        Створити шаблон звітного HTML-документом для відображення результатів роботи всіх лабораторних робіт.
+                        Придбати практичні навички роботи з GitHub, репозиторіями, HTML-документом, таблицями, зображеннями, посиланнями, списками, формами.
+                        Створити шаблон звітного HTML-документа для відображення результатів роботи всіх лабораторних робіт.
                     </p>
 
                     <h3>Посилання на репозиторії та живі сторінки (GitHub Pages)</h3>
@@ -187,55 +188,25 @@
 &lt;head&gt;
     &lt;meta charset="UTF-8"&gt;
     &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
-    &lt;title&gt;Complex Studio Inc.&lt;/title&gt;
+    &lt;title&gt;Complex Studio — Quantum Form&lt;/title&gt;
+    &lt;link rel="stylesheet" href="style.css"&gt;
 &lt;/head&gt;
 &lt;body&gt;
-    &lt;!-- Навігація (список + посилання) --&gt;
-    &lt;header&gt;
-        &lt;a href="#home"&gt;complex&lt;/a&gt;
-        &lt;nav&gt;
-            &lt;ul&gt;
-                &lt;li&gt;&lt;a href="#home"&gt;HOME&lt;/a&gt;&lt;/li&gt;
-                &lt;li&gt;&lt;a href="#about-us"&gt;ABOUT US&lt;/a&gt;&lt;/li&gt;
-                &lt;li&gt;&lt;a href="#project"&gt;PROJECT&lt;/a&gt;&lt;/li&gt;
-                &lt;li&gt;&lt;a href="#contact-us"&gt;CONTACT US&lt;/a&gt;&lt;/li&gt;
-                &lt;li&gt;&lt;a href="domain.html"&gt;BUSINESS LOGIC&lt;/a&gt;&lt;/li&gt;
-            &lt;/ul&gt;
-        &lt;/nav&gt;
+    &lt;header class="site-header" id="home"&gt;
+        &lt;div class="container header-inner"&gt;
+            &lt;a href="#home" class="brand-logo"&gt;COMPLEX STUDIO&lt;/a&gt;
+            &lt;nav aria-label="Primary Navigation"&gt;
+                &lt;ul class="nav-list"&gt;
+                    &lt;li&gt;&lt;a href="#home"&gt;HOME&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href="#about"&gt;ABOUT US&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href="#project"&gt;PROJECT&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href="#contact"&gt;CONTACT US&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href="logic.html" class="nav-highlight"&gt;BUSINESS LOGIC&lt;/a&gt;&lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/nav&gt;
+        &lt;/div&gt;
     &lt;/header&gt;
-
-    &lt;main id="home"&gt;
-        &lt;!-- Hero секція зі зображенням --&gt;
-        &lt;section&gt;
-            &lt;h1&gt;COMPLEX STUDIO&lt;/h1&gt;
-            &lt;p&gt;place where complexity and simplicity meet each other&lt;/p&gt;
-            &lt;img src="assets/webp/banner1.webp" alt="banner 1"&gt;
-        &lt;/section&gt;
-
-        &lt;!-- Секції About та Project з таблицею і списками --&gt;
-        &lt;section id="about-us"&gt;
-            &lt;h2&gt;ABOUT COMPLEX STUDIO&lt;/h2&gt;
-            ...
-        &lt;/section&gt;
-
-        &lt;section id="project"&gt;
-            &lt;h2&gt;THE QUANTUM TECHNOLOGY BEHIND EVERYTHING&lt;/h2&gt;
-            &lt;table border="1"&gt;...&lt;/table&gt;
-            &lt;ol&gt;...&lt;/ol&gt;
-        &lt;/section&gt;
-
-        &lt;!-- Секція Contact Us з формою та посиланням --&gt;
-        &lt;section id="contact-us"&gt;
-            &lt;h2&gt;CONTACT US&lt;/h2&gt;
-            &lt;form action="#" method="post"&gt;...&lt;/form&gt;
-            &lt;p&gt;Email: &lt;a href="mailto:smykmsha@gmail.com"&gt;smykmsha@gmail.com&lt;/a&gt;&lt;/p&gt;
-        &lt;/section&gt;
-    &lt;/main&gt;
-
-    &lt;footer&gt;
-        &lt;p&gt;Creator: Smyk Mykhailo&lt;/p&gt;
-        &lt;p&gt;GitHub: &lt;a href="https://github.com/tw1kz7" target="_blank"&gt;www.github.com/tw1kz7&lt;/a&gt;&lt;/p&gt;
-    &lt;/footer&gt;
+    ...
 &lt;/body&gt;
 &lt;/html&gt;</code></pre>
                     <p><a href="#top">&uarr; На початок сторінки</a></p>
@@ -248,33 +219,22 @@
                     <h2>3.1. HTML-код таблиці, скріншот та теорія</h2>
 
                     <h3>HTML-код таблиці з WEB-застосунка:</h3>
-                    <pre><code>&lt;table border="1" cellpadding="8" cellspacing="0"&gt;
-    &lt;caption&gt;Comparison: Classical Processors vs Quantum Form Engine&lt;/caption&gt;
+                    <pre><code>&lt;table class="data-table"&gt;
+    &lt;caption&gt;Table 1. Classical Calculators vs. Quantum Form Engine&lt;/caption&gt;
     &lt;thead&gt;
         &lt;tr&gt;
-            &lt;th scope="col"&gt;Criterion&lt;/th&gt;
-            &lt;th scope="col"&gt;Classical Computing&lt;/th&gt;
-            &lt;th scope="col"&gt;Quantum Form&lt;/th&gt;
+            &lt;th&gt;Feature / Criterion&lt;/th&gt;
+            &lt;th&gt;Traditional Calculator&lt;/th&gt;
+            &lt;th&gt;Standard CAS Software&lt;/th&gt;
+            &lt;th&gt;Quantum Form v2.6&lt;/th&gt;
         &lt;/tr&gt;
     &lt;/thead&gt;
     &lt;tbody&gt;
         &lt;tr&gt;
-            &lt;td&gt;Calculation Method&lt;/td&gt;
-            &lt;td&gt;Step-by-step sequential&lt;/td&gt;
-            &lt;td&gt;Multi-dimensional parallel&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td&gt;Equation Output&lt;/td&gt;
-            &lt;td&gt;Static text &amp; numbers&lt;/td&gt;
-            &lt;td&gt;Dynamic visual structures&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td rowspan="2"&gt;Architecture&lt;/td&gt;
-            &lt;td&gt;Binary deterministic logic&lt;/td&gt;
-            &lt;td&gt;Quantum-inspired adaptive engine&lt;/td&gt;
-        &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td colspan="2"&gt;Compatible with scientific, engineering &amp; abstract math workflows&lt;/td&gt;
+            &lt;td&gt;Execution Paradigm&lt;/td&gt;
+            &lt;td&gt;Sequential step-by-step&lt;/td&gt;
+            &lt;td&gt;Rule-based symbolic tree&lt;/td&gt;
+            &lt;td&gt;Multi-dimensional tensor states&lt;/td&gt;
         &lt;/tr&gt;
     &lt;/tbody&gt;
 &lt;/table&gt;</code></pre>
@@ -291,13 +251,10 @@
                         <li><code>&lt;caption&gt;</code> — задає заголовок (підпис) таблиці; розміщується першим тегом усередині <code>&lt;table&gt;</code>.</li>
                         <li><code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tfoot&gt;</code> — структурні теги для групування рядків заголовків, основного тіла та підсумкового блоку таблиці.</li>
                         <li><code>&lt;tr&gt;</code> (Table Row) — визначає один рядок таблиці.</li>
-                        <li><code>&lt;th&gt;</code> (Table Header) — створює клітинку-заголовок (текст виділяється жирним шрифтом і вирівнюється по центру).</li>
+                        <li><code>&lt;th&gt;</code> (Table Header) — створює клітинку-заголовок.</li>
                         <li><code>&lt;td&gt;</code> (Table Data) — створює стандартну клітинку з даними.</li>
-                        <li><code>&lt;colgroup&gt;</code> та <code>&lt;col&gt;</code> — теги для групування стовпців таблиці.</li>
-                        <li><strong>Атрибут <code>colspan="N"</code></strong> — об'єднує <em>N</em> сусідніх клітинок по горизонталі в межах одного рядка.</li>
-                        <li><strong>Атрибут <code>rowspan="N"</code></strong> — об'єднує <em>N</em> клітинок по вертикалі між сусідніми рядками.</li>
-                        <li><strong>Атрибут <code>scope="col | row"</code></strong> — вказує, чи стосується заголовок <code>&lt;th&gt;</code> стовпця або рядка (для доступності).</li>
-                        <li><strong>Атрибути <code>border</code>, <code>cellpadding</code>, <code>cellspacing</code></strong> — визначають товщину рамки таблиці, внутрішній відступ у клітинках та відстань між клітинками.</li>
+                        <li><strong>Атрибути <code>colspan="N"</code> та <code>rowspan="N"</code></strong> — об'єднують <em>N</em> сусідніх клітинок по горизонталі та вертикалі.</li>
+                        <li><strong>Атрибут <code>scope="col | row"</code></strong> — вказує, чи стосується заголовок <code>&lt;th&gt;</code> стовпця або рядка.</li>
                     </ul>
                     <p><a href="#top">&uarr; На початок сторінки</a></p>
                 </section>
@@ -309,21 +266,19 @@
                     <h2>3.2. HTML-код зображення, скріншот та теорія</h2>
 
                     <h3>HTML-код зображення з WEB-застосунка:</h3>
-                    <pre><code>&lt;div class="hero__banner"&gt;
+                    <pre><code>&lt;figure class="hero-media"&gt;
     &lt;img
-        src="assets/webp/banner1.webp"
-        alt="banner 1"
-        title="Complex Studio — Quantum Architecture"
-        width="1440"
-        height="460"
-        loading="eager"
-    &gt;
-&lt;/div&gt;</code></pre>
+        src="data:image/svg+xml;utf8,..."
+        alt="Monolithic architectural sphere structure of Complex Studio"
+        width="640"
+        height="400"&gt;
+    &lt;figcaption&gt;Fig. 1 — Architectural visualization of the Complex Studio computational core.&lt;/figcaption&gt;
+&lt;/figure&gt;</code></pre>
 
                     <h3>Скріншот зображення:</h3>
                     <figure>
                         <img src="images/screen-image.png" alt="Скріншот зображення з WEB-застосунка" width="700">
-                        <figcaption>Рис. 2. Відображення зображення-банера у секції Hero</figcaption>
+                        <figcaption>Рис. 2. Відображення зображення у секції Hero</figcaption>
                     </figure>
 
                     <h3>Теорія: тег <code>&lt;img&gt;</code> та його атрибути</h3>
@@ -332,12 +287,11 @@
                         растрових або векторних зображень (WEBP, PNG, JPEG, SVG, GIF) у HTML-документ.
                     </p>
                     <ul>
-                        <li><strong><code>src</code> (обов'язковий)</strong> — вказує відносний або абсолютний шлях (URL) до файлу зображення.</li>
-                        <li><strong><code>alt</code> (обов'язковий)</strong> — альтернативний текстовий опис зображення, який відображається при помилці завантаження файлу та використовується скрінрідерами й пошуковими системами.</li>
-                        <li><strong><code>width</code> та <code>height</code></strong> — задають ширину та висоту зображення в пікселях, дозволяючи браузеру зарезервувати місце під картинку до її завантаження.</li>
-                        <li><strong><code>title</code></strong> — визначає текст спливаючої підказки при наведенні курсора миші на зображення.</li>
-                        <li><strong><code>loading="lazy | eager"</code></strong> — керує режимом завантаження зображення (відкладене при прокручуванні або негайне).</li>
-                        <li><strong><code>srcset</code> та <code>sizes</code></strong> — атрибути для підключення адаптивних версій зображення під різну роздільну здатність екрана.</li>
+                        <li><strong><code>src</code> (обов'язковий)</strong> — вказує шлях (URL) до файлу зображення.</li>
+                        <li><strong><code>alt</code> (обов'язковий)</strong> — альтернативний текстовий опис зображення.</li>
+                        <li><strong><code>width</code> та <code>height</code></strong> — задають ширину та висоту зображення в пікселях.</li>
+                        <li><strong><code>title</code></strong> — визначає текст спливаючої підказки при наведенні курсора миші.</li>
+                        <li><strong><code>loading="lazy | eager"</code></strong> — керує режимом завантаження зображення.</li>
                         <li><strong>Теги <code>&lt;figure&gt;</code> та <code>&lt;figcaption&gt;</code></strong> — семантичні контейнери для оформлення ілюстрації разом із підписом до неї.</li>
                     </ul>
                     <p><a href="#top">&uarr; На початок сторінки</a></p>
@@ -350,19 +304,20 @@
                     <h2>3.3. HTML-код списків, скріншот та теорія</h2>
 
                     <h3>HTML-код списків з WEB-застосунка:</h3>
-                    <pre><code>&lt;!-- Маркований список навігації (Header) --&gt;
-&lt;ul class="header__nav-list"&gt;
-    &lt;li&gt;&lt;a href="#home"&gt;HOME&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="#about-us"&gt;ABOUT US&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="#project"&gt;PROJECT&lt;/a&gt;&lt;/li&gt;
-    &lt;li&gt;&lt;a href="#contact-us"&gt;CONTACT US&lt;/a&gt;&lt;/li&gt;
+                    <pre><code>&lt;!-- Маркований список (About Us) --&gt;
+&lt;ul class="styled-list"&gt;
+    &lt;li&gt;Symbolic and numerical mathematical modeling&lt;/li&gt;
+    &lt;li&gt;AI-assisted equation comprehension and simplification&lt;/li&gt;
+    &lt;li&gt;Real-time multi-dimensional structure visualization&lt;/li&gt;
+    &lt;li&gt;High-throughput quantum-inspired solver architecture&lt;/li&gt;
 &lt;/ul&gt;
 
 &lt;!-- Нумерований список етапів роботи Quantum Form --&gt;
-&lt;ol type="1" start="1"&gt;
-    &lt;li&gt;Input multidimensional mathematical equations&lt;/li&gt;
-    &lt;li&gt;Parallel quantum-inspired computation&lt;/li&gt;
-    &lt;li&gt;Dynamic real-time structure visualization&lt;/li&gt;
+&lt;ol class="styled-list"&gt;
+    &lt;li&gt;Input parsing of symbolic formulas, matrices, or raw datasets.&lt;/li&gt;
+    &lt;li&gt;Dimensional state mapping via quantum-inspired tensor networks.&lt;/li&gt;
+    &lt;li&gt;Parallel exploration of analytical and numerical solution paths.&lt;/li&gt;
+    &lt;li&gt;Interactive 3D structural rendering and step-by-step proof export.&lt;/li&gt;
 &lt;/ol&gt;</code></pre>
 
                     <h3>Скріншот списків:</h3>
@@ -376,11 +331,8 @@
                         <li><code>&lt;ul&gt;</code> (Unordered List) — створює маркований (невпорядкований) список.</li>
                         <li><code>&lt;ol&gt;</code> (Ordered List) — створює нумерований (впорядкований) список.</li>
                         <li><code>&lt;li&gt;</code> (List Item) — визначає окремий пункт списку всередині <code>&lt;ul&gt;</code> або <code>&lt;ol&gt;</code>.</li>
-                        <li><code>&lt;dl&gt;</code>, <code>&lt;dt&gt;</code>, <code>&lt;dd&gt;</code> — теги списку визначень: <code>&lt;dl&gt;</code> — контейнер списку, <code>&lt;dt&gt;</code> — термін, <code>&lt;dd&gt;</code> — визначення або опис терміна.</li>
-                        <li><strong>Атрибут <code>type="1 | A | a | I | i"</code></strong> (для <code>&lt;ol&gt;</code>) — задає вид маркерів нумерації (арабські цифри, великі/малі латинські літери, великі/малі римські цифри).</li>
-                        <li><strong>Атрибут <code>start="N"</code></strong> (для <code>&lt;ol&gt;</code>) — задає початкове число, з якого починається відлік нумерації списку.</li>
-                        <li><strong>Атрибут <code>reversed</code></strong> (для <code>&lt;ol&gt;</code>) — логічний атрибут, що змінює порядок нумерації на зворотний (за спаданням).</li>
-                        <li><strong>Атрибут <code>value="N"</code></strong> (для <code>&lt;li&gt;</code> у нумерованому списку) — примусово встановлює номер для конкретного пункту списку.</li>
+                        <li><code>&lt;dl&gt;</code>, <code>&lt;dt&gt;</code>, <code>&lt;dd&gt;</code> — теги списку визначень.</li>
+                        <li><strong>Атрибути <code>type</code>, <code>start</code>, <code>reversed</code></strong> — керують форматом та порядком нумерації в <code>&lt;ol&gt;</code>.</li>
                     </ul>
                     <p><a href="#top">&uarr; На початок сторінки</a></p>
                 </section>
@@ -398,8 +350,8 @@
                     </p>
                     <p>
                         Спроєктовано макет вебзастосунку у графічному редакторі <strong>Figma</strong> та реалізовано
-                        головну сторінку проєкту засобами HTML5 з використанням заголовків різних рівнів, зображень,
-                        таблиці, маркованих і нумерованих списків, форми та гіперпосилань.
+                        сторінки проєкту (<code>index.html</code> та <code>logic.html</code>) засобами HTML5 з використанням
+                        заголовків різних рівнів, зображень, таблиці, маркованих і нумерованих списків, форми та гіперпосилань.
                     </p>
                     <p>
                         Створено та налаштовано репозиторії на платформі <strong>GitHub</strong> для основного застосунку
@@ -417,13 +369,412 @@
 
 <br>
 
-<!-- Заглушки для наступних лабораторних робіт -->
+<!-- ================= ЛАБОРАТОРНА РОБОТА №2 ================= -->
 <section id="lab-2">
-    <table border="1" width="100%" cellpadding="14" cellspacing="0">
-        <tr>
-            <td>
-                <h2>Лабораторна робота №2</h2>
-                <p>Матеріали лабораторної роботи №2 будуть додані після її виконання. <a href="#top">&uarr; На початок</a></p>
+    <table border="1" width="100%" cellpadding="16" cellspacing="0">
+        <tr valign="top">
+            <!-- Ліве меню розділів ЛР №2 -->
+            <td width="28%">
+                <h2>Зміст ЛР №2</h2>
+                <ul>
+                    <li><a href="#l2-meta">1. Тема, мета, місце розташування ЛР №2</a></li>
+                    <li><a href="#l2-tag">2. Селектори тегу</a></li>
+                    <li><a href="#l2-class">3. Селектори класів</a></li>
+                    <li><a href="#l2-id">4. Селектори ідентифікаторів</a></li>
+                    <li><a href="#l2-other">5. Інші селектори</a></li>
+                    <li><a href="#l2-css-props">6. CSS: Шрифти Текст Таблиці Фон Контур Списки CSS Просунутий</a></li>
+                    <li><a href="#l2-conclusions">7. Висновки</a></li>
+                </ul>
+            </td>
+
+            <!-- Праве вікно виведення матеріалів ЛР №2 -->
+            <td width="72%">
+
+                <!-- 1. Тема, мета, місце розташування -->
+                <section id="l2-meta">
+                    <h2>1. Тема, мета, місце розташування ЛР №2</h2>
+
+                    <h3>Тема лабораторної роботи №2</h3>
+                    <p>
+                        КАСКАДНІ ТАБЛИЦІ СТИЛІВ. СЕЛЕКТОРИ ТЕГУ, КЛАСУ, ІДЕНТИФІКАТОРА. СТИЛЬОВЕ ОФОРМЛЕННЯ ТЕКСТОВИХ ЕЛЕМЕНТІВ В HTML-ДОКУМЕНТАХ.
+                    </p>
+
+                    <h3>Мета лабораторної роботи №2</h3>
+                    <p>
+                        Придбати практичні навички роботи з селекторами, ідентифікаторами, списками, різноманітними властивостями кольору і фону,
+                        зовнішніми та внутрішніми відступами, плаваючими елементами, оформленням текстових елементів.
+                    </p>
+
+                    <h3>Посилання на репозиторії та живі сторінки (GitHub Pages)</h3>
+                    <table border="1" width="100%" cellpadding="10" cellspacing="0">
+                        <thead>
+                        <tr>
+                            <th>Проєкт</th>
+                            <th>Посилання на репозиторій GitHub</th>
+                            <th>Посилання на живу сторінку (GitHub Pages)</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td><strong>Власний WEB-застосунок</strong><br>(Complex Studio — Quantum Form)</td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_appWEB-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_appWEB-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_appWEB-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_appWEB-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Звітний HTML-документ</strong><br>(Лабораторні роботи №1–2)</td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Резюме / Самостійні роботи</strong><br>(INDEPENDENT)</td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_INDEPENDENT-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_INDEPENDENT-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_INDEPENDENT-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_INDEPENDENT-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 2. Селектори тегу -->
+                <section id="l2-tag">
+                    <h2>2. Селектори тегу</h2>
+                    <p>
+                        Селектор тегу застосовує стильові правила до всіх HTML-елементів зазначеного типу на сторінці
+                        (<code>body</code>, <code>h1</code>, <code>h2</code>, <code>p</code>).
+                    </p>
+
+                    <h3>Програмний HTML-код (<code>appWEB/index.html</code>):</h3>
+                    <pre><code>&lt;body&gt;
+    &lt;h1&gt;COMPLEX STUDIO&lt;/h1&gt;
+    &lt;h2&gt;ABOUT COMPLEX STUDIO&lt;/h2&gt;
+    &lt;p&gt;We are not just another tech company — we're a movement redefining what's possible through computation.&lt;/p&gt;
+&lt;/body&gt;</code></pre>
+
+                    <h3>Програмний CSS-код (<code>appWEB/style.css</code>):</h3>
+                    <pre><code>body {
+    font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-main);
+    line-height: 1.65;
+}
+
+h1 {
+    font-size: clamp(2.3rem, 4.5vw, 3.6rem);
+    letter-spacing: 0.08em;
+    line-height: 1.1;
+    margin-bottom: 16px;
+}
+
+h2 {
+    font-size: 1.85rem;
+    letter-spacing: 0.1em;
+    margin-bottom: 28px;
+    border-left: 4px solid var(--accent);
+    padding-left: 14px;
+}
+
+p {
+    margin-bottom: 14px;
+    color: #d2dae6;
+}</code></pre>
+
+                    <h3>Зображення у браузері:</h3>
+                    <figure>
+                        <img src="images/lab2-tag.png" alt="Скріншот застосування селекторів тегу" width="700">
+                        <figcaption>Рис. 2.1. Відображення заголовка h1 та текстових блоків p у браузері</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 3. Селектори класів -->
+                <section id="l2-class">
+                    <h2>3. Селектори класів</h2>
+                    <p>
+                        Селектор класу (починається з крапки <code>.</code>) використовується для повторної стилізації
+                        груп елементів, яким призначено атрибут <code>class</code> (<code>.site-header</code>, <code>.brand-logo</code>, <code>.btn-primary</code>).
+                    </p>
+
+                    <h3>Програмний HTML-код (<code>appWEB/index.html</code>):</h3>
+                    <pre><code>&lt;header class="site-header" id="home"&gt;
+    &lt;div class="container header-inner"&gt;
+        &lt;a href="#home" class="brand-logo"&gt;COMPLEX STUDIO&lt;/a&gt;
+    &lt;/div&gt;
+&lt;/header&gt;
+
+&lt;a href="#project" class="btn btn-primary"&gt;EXPLORE QUANTUM FORM&lt;/a&gt;</code></pre>
+
+                    <h3>Програмний CSS-код (<code>appWEB/style.css</code>):</h3>
+                    <pre><code>.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(13, 15, 18, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+}
+
+.brand-logo {
+    font-weight: 800;
+    letter-spacing: 0.18em;
+    font-size: 1.1rem;
+    color: #ffffff;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    border: 1px solid var(--accent);
+}
+
+.btn-primary {
+    background: var(--accent);
+    color: #0d0f12;
+}</code></pre>
+
+                    <h3>Зображення у браузері:</h3>
+                    <figure>
+                        <img src="images/lab2-class.png" alt="Скріншот застосування селекторів класів" width="700">
+                        <figcaption>Рис. 2.2. Відображення шапки сайту .site-header та кнопки .btn-primary</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 4. Селектори ідентифікаторів -->
+                <section id="l2-id">
+                    <h2>4. Селектори ідентифікаторів</h2>
+                    <p>
+                        Селектор ідентифікатора (символ <code>#</code>) звертається до унікального елемента сторінки
+                        з конкретним атрибутом <code>id</code> (<code>#technology</code>, <code>#contact</code>).
+                    </p>
+
+                    <h3>Програмний HTML-код (<code>appWEB/index.html</code>):</h3>
+                    <pre><code>&lt;section class="section" id="technology"&gt;
+    &lt;div class="container"&gt;
+        &lt;h2&gt;THE QUANTUM TECHNOLOGY BEHIND EVERYTHING&lt;/h2&gt;
+        &lt;p class="lead-text"&gt;At the heart of our innovation lies quantum-inspired technology...&lt;/p&gt;
+    &lt;/div&gt;
+&lt;/section&gt;</code></pre>
+
+                    <h3>Програмний CSS-код (<code>appWEB/style.css</code>):</h3>
+                    <pre><code>#technology {
+    background: linear-gradient(180deg, #0d0f12 0%, #151a22 100%);
+}
+
+#contact {
+    border-top: 1px solid var(--border);
+}</code></pre>
+
+                    <h3>Зображення у браузері:</h3>
+                    <figure>
+                        <img src="images/lab2-id.png" alt="Скріншот застосування селекторів ідентифікаторів" width="700">
+                        <figcaption>Рис. 2.3. Оформлення секції #technology за допомогою селектора ідентифікатора</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 5. Інші селектори -->
+                <section id="l2-other">
+                    <h2>5. Інші селектори</h2>
+                    <p>
+                        У WEB-застосунку застосовано універсальний селектор (<code>*</code>), дочірній селектор (<code>&gt;</code>),
+                        сусідній селектор (<code>+</code>) та селектори атрибута (<code>[...]</code>).
+                    </p>
+
+                    <h3>Програмний HTML-код (<code>appWEB/index.html</code>):</h3>
+                    <pre><code>&lt;!-- Дочірній елемент nav у .header-inner --&gt;
+&lt;div class="container header-inner"&gt;
+    &lt;a href="#home" class="brand-logo"&gt;COMPLEX STUDIO&lt;/a&gt;
+    &lt;nav aria-label="Primary Navigation"&gt;...&lt;/nav&gt;
+&lt;/div&gt;
+
+&lt;!-- Сусідній елемент p.lead-text після h2 --&gt;
+&lt;h2&gt;THE QUANTUM TECHNOLOGY BEHIND EVERYTHING&lt;/h2&gt;
+&lt;p class="lead-text"&gt;At the heart of our innovation lies quantum-inspired technology...&lt;/p&gt;
+
+&lt;!-- Елементи з атрибутами type="text", type="email" та target="_blank" --&gt;
+&lt;input type="text" id="user-name" name="userName" required&gt;
+&lt;a href="https://github.com/tw1kz7" target="_blank" rel="noopener"&gt;github.com/tw1kz7&lt;/a&gt;</code></pre>
+
+                    <h3>Програмний CSS-код (<code>appWEB/style.css</code>):</h3>
+                    <pre><code>/* Універсальний селектор (*) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Дочірній селектор (&gt;) */
+.header-inner &gt; nav {
+    display: flex;
+    align-items: center;
+}
+
+/* Сусідній селектор (+) */
+h2 + .lead-text {
+    color: #ffffff;
+    font-weight: 500;
+}
+
+/* Селектори атрибута ([...]) */
+.form-group input[type="text"],
+.form-group input[type="email"] {
+    width: 100%;
+    padding: 10px 12px;
+    background: var(--bg-primary);
+    border: 1px solid var(--border);
+    color: #ffffff;
+}
+
+a[target="_blank"] {
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}</code></pre>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 6. CSS: Шрифти Текст Таблиці Фон Контур Списки CSS Просунутий -->
+                <section id="l2-css-props">
+                    <h2>6. CSS: Шрифти Текст Таблиці Фон Контур Списки CSS Просунутий</h2>
+
+                    <h3>Шрифти, колір тексту, фон та контур (<code>outline</code>):</h3>
+                    <pre><code>.definition-box {
+    border-left: 3px solid var(--accent);
+    padding: 12px 16px;
+    background: var(--bg-card);
+    color: var(--text-muted);
+    font-style: italic;
+    margin-bottom: 28px;
+    /* Контур (outline) */
+    outline: 1px dashed #6c7685;
+    outline-offset: 4px;
+}
+
+.hero-section {
+    padding: 72px 0;
+    border-bottom: 1px solid var(--border);
+    background: radial-gradient(circle at top right, #1e2430 0%, #0d0f12 60%);
+}</code></pre>
+
+                    <h3>CSS-властивості для багаторівневих списків:</h3>
+                    <pre><code>.styled-list {
+    margin: 12px 0 20px 22px;
+    list-style-type: square;
+    color: #d2dae6;
+}
+
+.styled-list ul {
+    margin: 6px 0 6px 22px;
+    list-style-type: circle;
+    color: var(--text-muted);
+}</code></pre>
+
+                    <h3>CSS-властивості для таблиць та CSS Просунутий (<code>:root</code>, <code>:nth-child</code>, <code>:hover</code>, <code>backdrop-filter</code>, <code>clamp()</code>):</h3>
+                    <pre><code>:root {
+    --bg-primary: #0d0f12;
+    --bg-secondary: #14181f;
+    --bg-card: #191e27;
+    --text-main: #edf1f7;
+    --accent: #d8e1ee;
+    --border: #2b3340;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-card);
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid var(--border);
+    padding: 14px 16px;
+    text-align: left;
+}
+
+.data-table th {
+    background: #212733;
+    color: #ffffff;
+}
+
+/* Псевдокласи :nth-child та :hover + плавний перехід transition */
+.data-table tr:nth-child(even) td {
+    background: #151921;
+}
+
+.data-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.data-table tbody tr:hover td {
+    background-color: #232b38;
+}</code></pre>
+
+                    <h3>Зображення у браузері:</h3>
+                    <figure>
+                        <img src="images/lab2-advanced.png" alt="Скріншот оформлення таблиці, контуру та списків" width="700">
+                        <figcaption>Рис. 2.4. Застосування контуру outline, багаторівневих списків та стилізованої таблиці</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 7. Висновки -->
+                <section id="l2-conclusions">
+                    <h2>7. Висновки</h2>
+                    <p>
+                        Під час виконання лабораторної роботи №2 було набуто практичних навичок роботи з каскадними
+                        таблицями стилів (CSS) та виконано стильове оформлення власного WEB-застосунку
+                        <strong>Complex Studio — Quantum Form</strong>, сторінки резюме та звітного HTML-документа.
+                    </p>
+                    <p>
+                        На практиці застосовано селектори тегу, класу, ідентифікатора, а також універсальний, дочірній,
+                        сусідній селектори та селектори атрибутів. Виконано налаштування шрифтів, кольору тексту, фону
+                        (включно з градієнтами), контурів (<code>outline</code>), багаторівневих списків, таблиць і прийомів
+                        просунутого CSS (CSS-змінні <code>:root</code>, псевдокласи <code>:nth-child</code>, <code>:hover</code>,
+                        <code>:focus</code>, функції <code>clamp()</code> та плавні переходи <code>transition</code>).
+                    </p>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
             </td>
         </tr>
     </table>
@@ -431,6 +782,7 @@
 
 <br>
 
+<!-- Заглушки для наступних лабораторних робіт -->
 <section id="lab-3">
     <table border="1" width="100%" cellpadding="14" cellspacing="0">
         <tr>
