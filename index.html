@@ -1879,5 +1879,295 @@ console.log("Загальна вартість (reduce):", totalStoreSum);</code
         </tr>
     </table>
 </section>
+
+<!-- ================= ЛАБОРАТОРНА РОБОТА №6 ================= -->
+<section id="lab-6">
+    <table border="1" width="100%" cellpadding="16" cellspacing="0">
+        <tr valign="top">
+            <!-- Ліве меню розділів ЛР №6 -->
+            <td width="28%">
+                <h2>Зміст ЛР №6</h2>
+                <ul>
+                    <li><a href="#l6-meta">1. Тема, постановка задачі та посилання</a></li>
+                    <li><a href="#l6-delegation">2. Делегування подій у власному WEB-застосунку</a></li>
+                    <li><a href="#l6-t2-4-6">3. Завдання №2, №4, №6 (Парні номери)</a></li>
+                    <li><a href="#l6-t7">4. Завдання №7 (Навігація по DOM, ul#categories)</a></li>
+                    <li><a href="#l6-t8">5. Завдання №8 (Обробка форми login-form)</a></li>
+                    <li><a href="#l6-t9">6. Завдання №9 (Зміна фону body, Change color)</a></li>
+                    <li><a href="#l6-t10">7. Завдання №10 (Генерація колекції div#boxes)</a></li>
+                    <li><a href="#l6-conclusions">8. Висновки до ЛР №6</a></li>
+                </ul>
+            </td>
+
+            <!-- Праве вікно виведення матеріалів ЛР №6 -->
+            <td width="72%">
+
+                <!-- 1. Тема, постановка задачі, посилання -->
+                <section id="l6-meta">
+                    <h2>1. Тема, постановка задачі та місце розташування ЛР №6</h2>
+
+                    <h3>Тема лабораторної роботи №6</h3>
+                    <p>
+                        ПРОТОТИПИ. КЛАСИ. ОБ'ЄКТНА МОДЕЛЬ ДОКУМЕНТА (DOM). ПОДІЇ. ОБ'ЄКТ ПОДІЇ. ДЕЛЕГУВАННЯ ПОДІЙ.
+                    </p>
+
+                    <h3>Постановка задачі та мета роботи</h3>
+                    <p>
+                        Придбати практичні навички роботи з об'єктною моделлю документа (DOM), обробкою подій,
+                        об'єктом події та механізмом делегування подій. Реалізувати у власному вебзастосунку
+                        (<code>appWEB/index.html</code>) відкриття модального вікна з описом вибраного елемента
+                        колекції за допомогою делегування подій, а також виконати завдання варіантів
+                        <strong>№2, 4, 6, 7, 8, 9, 10</strong> для парних номерів у списку групи (№18) у файлі
+                        <code>LR_IO-41_Smyk/lab6.html</code> із підключенням загального файлу стилів <code>style.css</code>.
+                    </p>
+
+                    <h3>Посилання на репозиторії та живі сторінки (GitHub Pages)</h3>
+                    <table border="1" width="100%" cellpadding="10" cellspacing="0">
+                        <thead>
+                        <tr>
+                            <th>Проєкт / HTML-файл</th>
+                            <th>Посилання на репозиторій GitHub</th>
+                            <th>Посилання на живу сторінку (GitHub Pages)</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td><strong>Власний WEB-застосунок</strong><br>Файл: <code>index.html</code>, <code>js/main.js</code></td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_appWEB-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_appWEB-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_appWEB-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_appWEB-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Звітний HTML-документ</strong><br>Файл: <code>index.html</code></td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>WEB-застосунок із JS-завданнями</strong><br>Файли: <code>lab6.html</code>, <code>style.css</code>, <code>js/lesson-6.js</code></td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/LR_IO-41_Smyk" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/LR_IO-41_Smyk
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/LR_IO-41_Smyk/lab6.html" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/LR_IO-41_Smyk/lab6.html
+                                </a>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 2. Делегування подій у власному WEB-застосунку -->
+                <section id="l6-delegation">
+                    <h2>2. Делегування подій у власному WEB-застосунку (<code>appWEB/index.html</code>)</h2>
+                    <p>
+                        У секції <code>#project</code> створено колекцію карток модулів <code>#modulesCollection</code>
+                        з атрибутами <code>data-module-id</code>. Замість призначення окремого обробника кожній картці
+                        встановлено єдиний слухач події <code>click</code> на батьківському контейнері, який визначає
+                        цільову картку через <code>event.target.closest(".module-card")</code> та відкриває модальне
+                        вікно <code>#moduleModal</code> з описом і технічними характеристиками вибраного модуля.
+                    </p>
+                    <pre><code>modulesCollection.addEventListener("click", (event) =&gt; {
+    const card = event.target.closest(".module-card");
+    if (!card || !modulesCollection.contains(card)) return;
+
+    const moduleId = card.dataset.moduleId;
+    const info = modulesData[moduleId];
+    if (!info) return;
+
+    moduleModalTitle.textContent = info.title;
+    moduleModalCode.textContent = info.code;
+    moduleModalDesc.textContent = info.description;
+    moduleModalSpecs.innerHTML = info.specs.map((item) =&gt; `&lt;li&gt;${item}&lt;/li&gt;`).join("");
+
+    moduleModal.hidden = false;
+});</code></pre>
+                    <figure>
+                        <img src="images/lab6-delegation.png" alt="Скріншот роботи делегування подій у Complex Studio" width="700">
+                        <figcaption>Рис. 6.1. Відкриття модального вікна з описом модуля при виборі картки в колекції (делегування подій)</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 3. Завдання 2, 4, 6 -->
+                <section id="l6-t2-4-6">
+                    <h2>3. Завдання №2, №4, №6 (Варіанти для парних номерів, <code>lab6.html</code>)</h2>
+                    <pre><code>// Завдання 2: Обмін вмістом між двома інпутами (SWAP ME)
+swapBtn.addEventListener("click", () =&gt; {
+    const tempValue = swapInput1.value;
+    swapInput1.value = swapInput2.value;
+    swapInput2.value = tempValue;
+});
+
+// Завдання 4: Зменшення та збільшення квадрата на 15px
+let boxSize = 100;
+decreaseBtn.addEventListener("click", () =&gt; {
+    boxSize = Math.max(15, boxSize - 15);
+    sizeBox.style.width = `${boxSize}px`;
+    sizeBox.style.height = `${boxSize}px`;
+});
+increaseBtn.addEventListener("click", () =&gt; {
+    boxSize += 15;
+    sizeBox.style.width = `${boxSize}px`;
+    sizeBox.style.height = `${boxSize}px`;
+});
+
+// Завдання 6: Подвоєння числових значень елементів списку
+doubleBtn.addEventListener("click", () =&gt; {
+    doubleListItems.forEach((item) =&gt; {
+        item.textContent = String(Number(item.textContent) * 2);
+    });
+});</code></pre>
+                    <figure>
+                        <img src="images/lab6-tasks2-4-6.png" alt="Скріншот виконання завдань 2, 4, 6" width="700">
+                        <figcaption>Рис. 6.2. Результат виконання Завдань №2, №4 та №6 на сторінці lab6.html</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 4. Завдання 7 -->
+                <section id="l6-t7">
+                    <h2>4. Завдання №7 (Навігація по DOM для <code>ul#categories</code>)</h2>
+                    <pre><code>const categoryItems = document.querySelectorAll("#categories .item");
+console.log(`Number of categories: ${categoryItems.length}`);
+
+categoryItems.forEach((item) =&gt; {
+    const title = item.querySelector("h2").textContent;
+    const elementsCount = item.querySelectorAll("ul li").length;
+    console.log(`Category: ${title}`);
+    console.log(`Elements: ${elementsCount}`);
+});</code></pre>
+                    <figure>
+                        <img src="images/lab6-task7-console.png" alt="Скріншот виконання Завдання 7 у Console" width="700">
+                        <figcaption>Рис. 6.3. Підрахунок категорій та вкладених елементів у вкладці Console</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 5. Завдання 8 -->
+                <section id="l6-t8">
+                    <h2>5. Завдання №8 (Обробка події <code>submit</code> форми <code>form.login-form</code>)</h2>
+                    <pre><code>loginForm.addEventListener("submit", (event) =&gt; {
+    event.preventDefault();
+    const { email, password } = event.currentTarget.elements;
+    const emailValue = email.value.trim();
+    const passwordValue = password.value.trim();
+
+    if (emailValue === "" || passwordValue === "") {
+        alert("All form fields must be filled in");
+        return;
+    }
+
+    console.log("Login form submitted:", { email: emailValue, password: passwordValue });
+    event.currentTarget.reset();
+});</code></pre>
+                    <figure>
+                        <img src="images/lab6-task8-form.png" alt="Скріншот виконання Завдання 8" width="700">
+                        <figcaption>Рис. 6.4. Результат відправлення форми login-form та вивід об'єкта в Console</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 6. Завдання 9 -->
+                <section id="l6-t9">
+                    <h2>6. Завдання №9 (Зміна кольору фону <code>&lt;body&gt;</code>)</h2>
+                    <pre><code>function getRandomHexColor() {
+    return `#${Math.floor(Math.random() * 16777215).toString(16).padStart(6, 0)}`;
+}
+
+changeColorBtn.addEventListener("click", () =&gt; {
+    const randomColor = getRandomHexColor();
+    document.body.style.backgroundColor = randomColor;
+    colorSpan.textContent = randomColor;
+});</code></pre>
+                    <figure>
+                        <img src="images/lab6-task9-color.png" alt="Скріншот виконання Завдання 9" width="700">
+                        <figcaption>Рис. 6.5. Зміна кольору фону сторінки та виведення HEX-коду у span.color</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 7. Завдання 10 -->
+                <section id="l6-t10">
+                    <h2>7. Завдання №10 (Створення та очищення колекції елементів <code>div#boxes</code>)</h2>
+                    <pre><code>function createBoxes(amount) {
+    const fragmentElements = [];
+    let size = 30;
+    for (let i = 0; i &lt; amount; i += 1) {
+        const box = document.createElement("div");
+        box.style.width = `${size}px`;
+        box.style.height = `${size}px`;
+        box.style.backgroundColor = getRandomHexColor();
+        fragmentElements.push(box);
+        size += 10;
+    }
+    boxesContainer.append(...fragmentElements);
+}
+
+function destroyBoxes() {
+    boxesContainer.innerHTML = "";
+}</code></pre>
+                    <figure>
+                        <img src="images/lab6-task10-boxes.png" alt="Скріншот виконання Завдання 10" width="700">
+                        <figcaption>Рис. 6.6. Динамічно згенерована колекція елементів у div#boxes</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 8. Висновки -->
+                <section id="l6-conclusions">
+                    <h2>8. Висновки до лабораторної роботи №6</h2>
+                    <p>
+                        Під час виконання лабораторної роботи №6 було опановано методи пошуку та навігації по елементах
+                        об'єктної моделі документа (<code>querySelector</code>, <code>querySelectorAll</code>,
+                        <code>closest</code>), динамічне створення і видалення вузлів DOM (<code>document.createElement</code>,
+                        <code>append</code>), а також роботу з інлайн-стилями та формами.
+                    </p>
+                    <p>
+                        На практиці застосовано патерн <strong>делегування подій</strong> у власному вебзастосунку
+                        <strong>Complex Studio — Quantum Form</strong>, що дозволило обробляти кліки по всіх елементах
+                        колекції одним слухачем на батьківському контейнері та відображати детальну інформацію про вибраний
+                        модуль у модальному вікні.
+                    </p>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+            </td>
+        </tr>
+    </table>
+</section>
+
 </body>
 </html>
