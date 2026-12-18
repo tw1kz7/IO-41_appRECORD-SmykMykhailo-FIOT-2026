@@ -36,6 +36,8 @@
             <td><a href="#lab-4">Лабораторна робота №4</a></td>
             <td><a href="#lab-5">Лабораторна робота №5</a></td>
             <td><a href="#lab-6">Лабораторна робота №6</a></td>
+            <td><a href="#project-vanilla-js">Індивідуальний навчальний проєкт (Vanilla JS)</a></td>
+            <td><a href="#project-react">React</a></td>
         </tr>
     </table>
 </nav>
@@ -2168,6 +2170,628 @@ function destroyBoxes() {
         </tr>
     </table>
 </section>
+<!-- ================= ІНДИВІДУАЛЬНИЙ НАВЧАЛЬНИЙ ПРОЄКТ (VANILLA JS) ================= -->
+<section id="project-vanilla-js">
+    <table border="1" width="100%" cellpadding="16" cellspacing="0">
+        <tr valign="top">
+            <!-- Ліве меню розділу -->
+            <td width="28%">
+                <h2>Індивідуальний навчальний проєкт (Vanilla JS)</h2>
+                <ul>
+                    <li><a href="#vjs-meta">1. Тема, мета та місце розташування</a></li>
+                    <li><a href="#vjs-stack">2. Архітектура та стек технологій</a></li>
+                    <li><a href="#vjs-features">3. Функціонал та оптимізація</a></li>
+                    <li><a href="#vjs-code">4. Ключові фрагменти коду</a></li>
+                    <li><a href="#vjs-screenshots">5. Скріншоти роботи застосунку</a></li>
+                    <li><a href="#vjs-conclusions">6. Висновки</a></li>
+                </ul>
+            </td>
 
+            <!-- Праве вікно виведення -->
+            <td width="72%">
+
+                <!-- 1. Тема, мета, посилання -->
+                <section id="vjs-meta">
+                    <h2>1. Тема, мета та місце розташування проєкту BlocksJS (Vanilla JS)</h2>
+
+                    <h3>Назва та суть проєкту</h3>
+                    <p>
+                        <strong>BlocksJS</strong> — навчальний full stack вебзастосунок для створення,
+                        переміщення та видалення кольорових геометричних блоків на сторінці з подальшим
+                        збереженням готової композиції («картинки») у базі даних під унікальним
+                        ідентифікатором <code>id</code>. Попри мінімалістичний інтерфейс, основна цінність
+                        проєкту полягає у практичному поєднанні фронтенду, бекенду, бази даних і повноцінного
+                        деплою в єдиний працюючий сервіс.
+                    </p>
+
+                    <h3>Мета роботи</h3>
+                    <p>
+                        Навчитися створювати повноцінні full stack проєкти, організовувати взаємодію між
+                        клієнтською частиною на Vanilla JS, сервером на Node.js і базою даних MongoDB,
+                        оптимізувати кількість запитів до БД та виконувати деплой застосунку на хмарний хостинг.
+                    </p>
+
+                    <h3>Посилання на репозиторій та живу сторінку</h3>
+                    <table border="1" width="100%" cellpadding="10" cellspacing="0">
+                        <thead>
+                        <tr>
+                            <th>Проєкт</th>
+                            <th>Посилання на репозиторій GitHub</th>
+                            <th>Посилання на живу сторінку</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td><strong>BlocksJS (Vanilla JS, Full Stack)</strong></td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/BlocksJS" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/BlocksJS
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://blocksjs-production.up.railway.app" target="_blank" rel="noopener noreferrer">
+                                    https://blocksjs-production.up.railway.app
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Звітний HTML-документ</strong></td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 2. Архітектура та стек технологій -->
+                <section id="vjs-stack">
+                    <h2>2. Архітектура та стек технологій</h2>
+                    <ul>
+                        <li><strong>Frontend:</strong> HTML, CSS, чистий JavaScript (Vanilla JS, ES-модулі, <code>fetch</code>, <code>async/await</code>, робота з <code>URL.searchParams</code> та DOM). Конфігурацію базової адреси API (<code>baseUrl</code>) винесено в окремий модуль <code>./con.js</code>.</li>
+                        <li><strong>Backend:</strong> сервер на <strong>Node.js</strong>, який опрацьовує HTTP-запити від клієнта та взаємодіє з базою даних (зокрема ендпоінт <code>/blocks?id=...</code>).</li>
+                        <li><strong>База даних:</strong> <strong>MongoDB</strong> — збереження унікальних композицій блоків за ідентифікатором <code>id</code>.</li>
+                        <li><strong>Деплой та хостинг:</strong> <strong>Railway</strong> (публічна адреса застосунку — <code>blocksjs-production.up.railway.app</code>).</li>
+                    </ul>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 3. Функціонал та оптимізація -->
+                <section id="vjs-features">
+                    <h2>3. Функціонал та оптимізація</h2>
+                    <ul>
+                        <li><strong>Генерація блоків:</strong> користувач задає кількість, колір, ширину та висоту блоків і натискає <code>Generate</code> — блоки випадково розташовуються в межах поточного вікна з обмеженням координат через <code>Math.max(0, ...)</code>, щоб не виходити за верхній і лівий краї.</li>
+                        <li><strong>Керування блоками:</strong> кожен створений блок має власні кнопки переміщення (<code>^</code>, <code>v</code>, <code>&lt;</code>, <code>&gt;</code>) та кнопку видалення (<code>X</code>), що дає змогу складати довільні композиції.</li>
+                        <li><strong>Збереження та поширення за <code>id</code>:</strong> кожна композиція («картинка») зберігається у MongoDB з унікальним <code>id</code>. За згенерованим посиланням <code>Url to your image</code> інша людина може відкрити саме вашу композицію через query-параметр <code>?id=...</code>.</li>
+                        <li><strong>Оптимізація запитів до БД:</strong> замість виконання окремого запиту при додаванні кожного блока, створені об'єкти збираються у список (<code>blockPayload</code>), після чого до бази даних виконується лише один спільний запит із готовим масивом об'єктів.</li>
+                        <li><strong>Оптимізація рендерингу DOM:</strong> при завантаженні збереженої картинки згенеровані елементи спочатку накопичуються у масиві <code>blocks</code>, а потім вставляються в контейнер <code>mainBlock</code> за одну операцію <code>mainBlock.append(...blocks)</code>.</li>
+                    </ul>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 4. Ключові фрагменти коду -->
+                <section id="vjs-code">
+                    <h2>4. Ключові фрагменти програмного коду</h2>
+
+                    <h3>Асинхронне читання збереженої композиції з API (<code>asyncHandleReadMemory</code>)</h3>
+                    <pre><code>import { baseUrl } from "./con.js";
+
+export default async function asyncHandleReadMemory(id) {
+    const response = await fetch(`${baseUrl}/blocks?id=${id}`);
+    console.log(response);
+    if (response.ok) {
+        const json = await response.json();
+        return json;
+    }
+
+    return [];
+}</code></pre>
+
+                    <h3>Завантаження блоків за параметром URL <code>?id=...</code> та пакетна генерація</h3>
+                    <pre><code>const searchId = new URL(location.href);
+const id = searchId.searchParams.get("id");
+
+if (id) {
+    blocksState = await asyncHandleReadMemory(id);
+
+    const blocks = [];
+    for (let i = 0; i &lt; blocksState.length; i++) {
+        // Замість додавання кожного блоку по одному вставляємо одразу весь масив
+        const block = renderBlock(blocksState[i], blocksState);
+        blocks.push(block);
+    }
+    mainBlock.append(...blocks);
+}
+
+addForm.onsubmit = async function (event) {
+    event.preventDefault();
+    const amount = amountInput.value;
+    const blocks = [];
+
+    for (let i = 0; i &lt; amount; i++) {
+        const potentialTop = (Math.random() * window.innerHeight) - heightInput.value;
+        const potentialLeft = (Math.random() * window.innerWidth) - widthInput.value;
+
+        const blockPayload = {
+            width: widthInput.value,
+            height: heightInput.value,
+            color: colorInput.value,
+            top: Math.max(0, potentialTop),
+            left: Math.max(0, potentialLeft)
+        };
+
+        blocksState.push(blockPayload);
+        const block = renderBlock(blockPayload, blocksState);
+        blocks.push(block);
+    }
+
+    // Далі згенеровані елементи додаються в DOM, а накопичений список об'єктів
+    // зберігається одним запитом до бази даних
+};</code></pre>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 5. Скріншоти роботи застосунку -->
+                <section id="vjs-screenshots">
+                    <h2>5. Скріншоти роботи застосунку</h2>
+                    <figure>
+                        <img src="images/blocksjs-multi.png" alt="Генерація та керування кількома блоками у BlocksJS" width="700">
+                        <figcaption>Рис. В1. Генерація та позиціонування кількох блоків різного кольору з кнопками переміщення та видалення</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/blocksjs-link.png" alt="Згенероване посилання Url to your image у BlocksJS" width="700">
+                        <figcaption>Рис. В2. Створення червоного блока (200&times;180) та поява посилання «Url to your image» для поширення</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/blocksjs-shared.png" alt="Відкриття збереженої картинки за посиланням у BlocksJS" width="700">
+                        <figcaption>Рис. В3. Відтворення збереженої композиції з MongoDB за унікальним id у посилання</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 6. Висновки -->
+                <section id="vjs-conclusions">
+                    <h2>6. Висновки</h2>
+                    <p>
+                        У ході створення індивідуального навчального проєкту <strong>BlocksJS</strong> на Vanilla JS
+                        було пройдено повний цикл розробки першого full stack застосунку: від побудови інтерфейсу
+                        і клієнтської логіки на ES-модулях до написання бекенду на <strong>Node.js</strong>,
+                        підключення бази даних <strong>MongoDB</strong> та розгортання проєкту на платформі
+                        <strong>Railway</strong>.
+                    </p>
+                    <p>
+                        На практиці закріплено асинхронну роботу з <code>fetch</code> та <code>async/await</code>,
+                        читання query-параметрів через <code>URL.searchParams</code>, пакетне додавання елементів
+                        у DOM (<code>mainBlock.append(...blocks)</code>) і оптимізацію взаємодії з базою даних
+                        шляхом об'єднання нових блоків у спільний список перед відправленням одного запиту.
+                    </p>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+            </td>
+        </tr>
+    </table>
+</section>
+<!-- ================= REACT ================= -->
+<!-- ================= REACT ================= -->
+<section id="project-react">
+    <table border="1" width="100%" cellpadding="16" cellspacing="0">
+        <tr valign="top">
+            <!-- Ліве меню розділу -->
+            <td width="28%">
+                <h2>React</h2>
+                <ul>
+                    <li><a href="#react-meta">1. Тема, мета та місце розташування</a></li>
+                    <li><a href="#react-migration">2. Перехід із Vanilla JS на React та стек</a></li>
+                    <li><a href="#react-components">3. Компоненти, стан і логіка</a></li>
+                    <li><a href="#react-code">4. Ключові фрагменти коду (JSX)</a></li>
+                    <li><a href="#react-screenshots">5. Скріншоти роботи застосунку</a></li>
+                    <li><a href="#react-conclusions">6. Висновки</a></li>
+                </ul>
+            </td>
+
+            <!-- Праве вікно виведення -->
+            <td width="72%">
+
+                <!-- 1. Тема, мета, посилання -->
+                <section id="react-meta">
+                    <h2>1. Тема, мета та місце розташування проєкту BlocksReact (React)</h2>
+
+                    <h3>Назва та опис проєкту</h3>
+                    <p>
+                        <strong>BlocksReact</strong> — переписана на бібліотеку <strong>React</strong>
+                        (збірка <strong>Vite</strong>) версія індивідуального full stack застосунку
+                        <strong>BlocksJS</strong>. Користувач може генерувати довільну кількість кольорових
+                        блоків із заданими розмірами, переміщувати їх на 1 піксель кнопками
+                        (<code>^</code>, <code>&lt;</code>, <code>&gt;</code>, <code>v</code>), видаляти
+                        окремі елементи та публікувати готову композицію одним пакетним запитом
+                        <code>POST /blocks</code> до бекенду на <strong>Node.js</strong> і бази даних
+                        <strong>MongoDB</strong> із генерацією унікального посилання <code>?id=...</code>.
+                    </p>
+
+                    <h3>Мета роботи</h3>
+                    <p>
+                        Закріпити принципи компонентної архітектури React на прикладі міграції реального
+                        проєкту з імперативного керування DOM (Vanilla JS) на декларативний підхід:
+                        розбиття інтерфейсу на повторно використовувані компоненти (<code>Form</code>,
+                        <code>Block</code>), роботу з JSX, <code>props</code>, імутабельним оновленням
+                        стану (<code>useState</code> + <code>structuredClone</code>), побічними ефектами
+                        та функціями очищення (<code>useEffect</code>) і умовним рендерингом.
+                    </p>
+
+                    <h3>Посилання на репозиторій та живу сторінку</h3>
+                    <table border="1" width="100%" cellpadding="10" cellspacing="0">
+                        <thead>
+                        <tr>
+                            <th>Проєкт</th>
+                            <th>Посилання на репозиторій GitHub</th>
+                            <th>Посилання на живу сторінку / деплой</th>
+                        </tr>
+                        </thead>
+                        <tbody>
+                        <tr>
+                            <td><strong>BlocksReact (React + Vite)</strong></td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/BlocksReact" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/BlocksReact
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://blocksreact-production.up.railway.app/" target="_blank" rel="noopener noreferrer">
+                                    https://blocksreact-production.up.railway.app/
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Backend API (Node.js + MongoDB)</strong></td>
+                            <td>&mdash;</td>
+                            <td>
+                                <a href="https://melodious-charisma-production-857768e1.up.railway.app" target="_blank" rel="noopener noreferrer">
+                                    https://melodious-charisma-production-857768e1.up.railway.app
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Вихідна версія BlocksJS (Vanilla JS)</strong></td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/BlocksJS" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/BlocksJS
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://blocksjs-production.up.railway.app" target="_blank" rel="noopener noreferrer">
+                                    https://blocksjs-production.up.railway.app
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>Звітний HTML-документ</strong></td>
+                            <td>
+                                <a href="https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026" target="_blank" rel="noopener noreferrer">
+                                    https://github.com/tw1kz7/IO-41_appRECORD-SmykMykhailo-FIOT-2026
+                                </a>
+                            </td>
+                            <td>
+                                <a href="https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/" target="_blank" rel="noopener noreferrer">
+                                    https://tw1kz7.github.io/IO-41_appRECORD-SmykMykhailo-FIOT-2026/
+                                </a>
+                            </td>
+                        </tr>
+                        </tbody>
+                    </table>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 2. Перехід із Vanilla JS на React та стек -->
+                <section id="react-migration">
+                    <h2>2. Перехід із Vanilla JS на React та стек технологій</h2>
+                    <ul>
+                        <li><strong>Фронтенд і збірка:</strong> React, <strong>Vite</strong> (точка входу <code>index.html</code> &rarr; <code>src/main.jsx</code>, рендер <code>&lt;App title="title 1" /&gt;</code> через <code>createRoot</code>).</li>
+                        <li><strong>Стилізація:</strong> CSS-змінні у <code>src/index.css</code> із підтримкою світлої та темної теми через <code>@media (prefers-color-scheme: dark)</code>, стилі компонентів у <code>src/App.css</code> та інлайн-позиціонування кожного блока через React-атрибут <code>style</code>.</li>
+                        <li><strong>Бекенд, БД та деплой:</strong> окремо задеплоєний сервер на <strong>Node.js</strong> із базою даних <strong>MongoDB</strong> (<code>baseUrl</code> винесено в <code>src/utils/con.js</code>), фронтенд розгорнуто на <strong>Railway</strong>.</li>
+                        <li><strong>Ключова відмінність від Vanilla JS:</strong> замість ручного створення DOM-вузлів у <code>renderBlock()</code> і пакетної вставки через <code>mainBlock.append(...blocks)</code> інтерфейс описується декларативно через масив стану <code>bricks</code> і метод <code>bricks.map(...)</code>. Додатково введено стан змін <code>isDirty</code>, завдяки якому кнопка <code>Publish</code> з'являється лише тоді, коли композицію дійсно змінено і вона не порожня.</li>
+                    </ul>
+
+                    <h3>Структура файлів проєкту</h3>
+                    <pre><code>BlocksReact/
+├── index.html
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    ├── App.css
+    ├── index.css
+    ├── components/
+    │   ├── Block.jsx
+    │   └── Form.jsx
+    └── utils/
+        ├── con.js
+        ├── asyncHandleReadMemory.js
+        ├── handleWriteMemory.js
+        └── colorInvert.js</code></pre>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 3. Компоненти, стан і логіка -->
+                <section id="react-components">
+                    <h2>3. Компоненти, стан і логіка</h2>
+                    <ul>
+                        <li><strong><code>src/main.jsx</code>:</strong> монтує кореневий компонент <code>App</code> у контейнер <code>#root</code> і передає проп <code>title="title 1"</code>.</li>
+                        <li><strong><code>src/App.jsx</code>:</strong> керує глобальним станом <code>bricks</code> (масив блоків), <code>url</code> (згенероване посилання на збережену картинку), <code>isDirty</code> (прапорець незбережених змін) і <code>count</code> (демонстрація умовного рендерингу та розмонтування форми). У <code>useEffect</code> з порожнім масивом залежностей зчитує query-параметр <code>id</code> через <code>URL.searchParams</code> і завантажує блоки з бекенду через <code>asyncHandleReadMemory(id)</code>. Функція <code>handlePublish()</code> відправляє весь масив <code>bricks</code> одним POST-запитом, формує посилання <code>location.origin + location.pathname + "?id=" + id</code> та очищує полотно.</li>
+                        <li><strong><code>src/components/Form.jsx</code>:</strong> керована форма створення блоків із локальним станом <code>amount</code>, <code>width</code>, <code>height</code> та <code>color</code>. Функція <code>handleCreateBlock()</code> генерує масив об'єктів <code>blockPayload</code> з обмеженням координат через <code>Math.max(0, ...)</code> та додає їх до стану через функціональне оновлення <code>setBricks((prev) =&gt; prev.concat(blocks))</code>. Усередині <code>useEffect</code> реалізовано таймер <code>setInterval</code> із функцією очищення <code>clearInterval(timer)</code>, яка спрацьовує при розмонтуванні компонента (коли <code>count</code> досягає 5).</li>
+                        <li><strong><code>src/components/Block.jsx</code>:</strong> відображає один блок за деструктуризованими пропсами <code>payload: { width, height, color, top, left }</code>. Функції <code>handleMove()</code> і <code>handleDelete()</code> оновлюють стан імутабельно за допомогою глибокого копіювання <code>structuredClone(prev)</code> і ставлять <code>setIsDirty(true)</code>. Кнопки переміщення описані за принципом <strong>DRY</strong> у масиві <code>buttons</code>, а для контрастного фону кнопок використовується утиліта <code>colorInvert(color)</code>.</li>
+                        <li><strong><code>src/utils/con.js</code>, <code>asyncHandleReadMemory.js</code>, <code>handleWriteMemory.js</code>:</strong> модуль базового URL API та утиліти асинхронного читання (<code>GET /blocks?id=...</code>) і пакетного запису (<code>POST /blocks</code> із поверненням <code>id</code> через <code>response.text()</code>).</li>
+                    </ul>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 4. Ключові фрагменти коду (JSX) -->
+                <section id="react-code">
+                    <h2>4. Ключові фрагменти коду (JSX та утиліти)</h2>
+
+                    <h3><code>src/App.jsx</code> — стан, завантаження за <code>id</code>, публікація та умовний рендеринг</h3>
+                    <pre><code>import { useEffect, useState } from "react";
+import "./App.css";
+import handleWriteMemory from "./utils/handleWriteMemory.js";
+import Block from "./components/Block.jsx";
+import Form from "./components/Form.jsx";
+import asyncHandleReadMemory from "./utils/asyncHandleReadMemory.js";
+
+function App(props) {
+    let [bricks, setBricks] = useState([]);
+    let [url, setUrl] = useState("");
+    let [isDirty, setIsDirty] = useState(false);
+
+    useEffect(() =&gt; {
+        const searchId = new URL(location.href);
+        const id = searchId.searchParams.get("id");
+
+        if (id) {
+            asyncHandleReadMemory(id).then(setBricks);
+        }
+    }, []);
+
+    function handleGenerateLink(id) {
+        setUrl(location.origin + location.pathname + "?id=" + id);
+    }
+
+    function handlePublish() {
+        handleWriteMemory(bricks).then(handleGenerateLink);
+        setBricks([]);
+    }
+
+    const isPublishVisible = isDirty &amp;&amp; bricks.length != 0;
+    let [count, setCount] = useState(0);
+
+    return (
+        &lt;main&gt;
+            &lt;h1&gt;{props.title}&lt;/h1&gt;
+            &lt;button onClick={() =&gt; setCount(count + 1)}&gt;Count&lt;/button&gt;
+            {count &lt; 5 &amp;&amp; &lt;Form setIsDirty={setIsDirty} setBricks={setBricks} /&gt;}
+            {isPublishVisible &amp;&amp; &lt;button onClick={handlePublish}&gt;Publish&lt;/button&gt;}
+            {url &amp;&amp; &lt;a href={url}&gt;URL TO YOUR IMAGE&lt;/a&gt;}
+            &lt;section&gt;
+                {bricks.map((brick, index) =&gt; (
+                    &lt;Block
+                        key={index}
+                        payload={brick}
+                        setBricks={setBricks}
+                        setIsDirty={setIsDirty}
+                        index={index}
+                    /&gt;
+                ))}
+            &lt;/section&gt;
+        &lt;/main&gt;
+    );
+}
+
+export default App;</code></pre>
+
+                    <h3><code>src/components/Form.jsx</code> — керовані поля, пакетна генерація та cleanup у <code>useEffect</code></h3>
+                    <pre><code>import { useEffect, useState } from "react";
+
+export default function Form({ setBricks, setIsDirty }) {
+    let [amount, setAmount] = useState(1);
+    let [width, setWidth] = useState(10);
+    let [height, setHeight] = useState(10);
+    let [color, setColor] = useState("black");
+
+    useEffect(() =&gt; {
+        console.log("start");
+        const timer = setInterval(() =&gt; console.log("ok"), 1000);
+        return () =&gt; {
+            console.log("ended");
+            clearInterval(timer);
+        };
+    }, []);
+
+    function handleCreateBlock(width, height, color) {
+        const blocks = [];
+        for (let i = 0; i &lt; amount; i++) {
+            const potentialTop = (Math.random() * window.innerHeight) - height;
+            const potentialLeft = (Math.random() * window.innerWidth) - width;
+
+            const blockPayload = {
+                width: width,
+                height: height,
+                color: color,
+                top: Math.max(0, potentialTop),
+                left: Math.max(0, potentialLeft)
+            };
+            blocks.push(blockPayload);
+        }
+        setBricks((prev) =&gt; prev.concat(blocks));
+        setIsDirty(true);
+    }
+
+    return (
+        &lt;form onSubmit={(event) =&gt; {
+            event.preventDefault();
+            handleCreateBlock(width, height, color);
+        }}&gt;
+            &lt;input type="number" value={amount} onChange={(event) =&gt; setAmount(event.target.value)} required min={1} /&gt;
+            &lt;input type="number" value={width} onChange={(event) =&gt; setWidth(event.target.value)} required min={1} /&gt;
+            &lt;input type="number" value={height} onChange={(event) =&gt; setHeight(event.target.value)} required min={1} /&gt;
+            &lt;input type="color" value={color} onChange={(event) =&gt; setColor(event.target.value)} /&gt;
+            &lt;button&gt;Create&lt;/button&gt;
+        &lt;/form&gt;
+    );
+}</code></pre>
+
+                    <h3><code>src/components/Block.jsx</code> — імутабельне оновлення через <code>structuredClone</code> і DRY-кнопки</h3>
+                    <pre><code>import colorInvert from "../utils/colorInvert.js";
+
+export default function Block({
+    setBricks,
+    setIsDirty,
+    index,
+    payload: { width, height, color, top, left }
+}) {
+    function handleMove(key, value) {
+        setBricks((prev) =&gt; {
+            let copy = structuredClone(prev);
+            copy[index][key] = value;
+            return copy;
+        });
+        setIsDirty(true);
+    }
+
+    function handleDelete() {
+        setBricks((prev) =&gt; {
+            let copy = structuredClone(prev);
+            copy.splice(index, 1);
+            return copy;
+        });
+        setIsDirty(true);
+    }
+
+    const buttons = [
+        { innerText: "^", left: "50%", top: "-30%", transform: "translateX(-50%)", click() { handleMove("top", top - 1); } },
+        { innerText: "&lt;", left: "-30%", top: "50%", transform: "translateY(-50%)", click() { handleMove("left", left - 1); } },
+        { innerText: "&gt;", left: "110%", top: "50%", transform: "translateY(-50%)", click() { handleMove("left", left + 1); } },
+        { innerText: "v", left: "50%", top: "110%", transform: "translateX(-50%)", click() { handleMove("top", top + 1); } }
+    ];
+
+    return (
+        &lt;div style={{
+            position: "absolute",
+            top: top + "px",
+            left: left + "px",
+            width: width + "px",
+            height: height + "px",
+            background: color
+        }}&gt;
+            &lt;button onClick={handleDelete}&gt;❌&lt;/button&gt;
+            {buttons.map((button) =&gt; (
+                &lt;button
+                    key={button.innerText}
+                    style={{
+                        position: "absolute",
+                        left: button.left,
+                        top: button.top,
+                        background: colorInvert(color),
+                        transform: button.transform
+                    }}
+                    onClick={button.click}
+                &gt;
+                    {button.innerText}
+                &lt;/button&gt;
+            ))}
+        &lt;/div&gt;
+    );
+}</code></pre>
+
+                    <h3><code>src/utils/handleWriteMemory.js</code> та <code>asyncHandleReadMemory.js</code></h3>
+                    <pre><code>// src/utils/handleWriteMemory.js
+import { baseUrl } from "./con.js";
+
+export default function handleWriteMemory(blocksState) {
+    return fetch(`${baseUrl}/blocks`, {
+        method: "POST",
+        headers: {
+            "Content-type": "application/json",
+            "Accept": "application/json"
+        },
+        body: JSON.stringify(blocksState)
+    }).then((response) =&gt; response.text());
+}
+
+// src/utils/asyncHandleReadMemory.js
+import { baseUrl } from "./con.js";
+
+export default async function asyncHandleReadMemory(id) {
+    const response = await fetch(`${baseUrl}/blocks?id=${id}`);
+    console.log(response);
+    if (response.ok) {
+        const json = await response.json();
+        return json;
+    }
+
+    return [];
+}</code></pre>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 5. Скріншоти роботи застосунку -->
+                <section id="react-screenshots">
+                    <h2>5. Скріншоти роботи застосунку</h2>
+                    <figure>
+                        <img src="images/blocksjs-react-main.png" alt="Головний екран BlocksReact із формою та створеними блоками" width="700">
+                        <figcaption>Рис. R1. Головний інтерфейс BlocksReact: форма створення блоків, згенеровані елементи з кнопками керування та кнопка Publish</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="images/blocksjs-react-shared.png" alt="Посилання URL TO YOUR IMAGE та завантаження композиції у BlocksReact" width="700">
+                        <figcaption>Рис. R2. Отримання посилання «URL TO YOUR IMAGE» після публікації та відтворення композиції з MongoDB за параметром id</figcaption>
+                    </figure>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+                <hr>
+
+                <!-- 6. Висновки -->
+                <section id="react-conclusions">
+                    <h2>6. Висновки</h2>
+                    <p>
+                        Під час переписування проєкту <strong>BlocksJS</strong> на бібліотеку <strong>React</strong>
+                        у зв'язці зі збирачем <strong>Vite</strong> було на практиці порівняно імперативний підхід
+                        (пряме створення елементів у DOM) із декларативним компонентним підходом. Логіку застосунку
+                        розділено на окремі компоненти (<code>App</code>, <code>Form</code>, <code>Block</code>) та
+                        допоміжні модулі в <code>src/utils/</code>, реалізовано імутабельне оновлення масиву блоків
+                        через <code>structuredClone()</code>, відстеження змін за прапорцем <code>isDirty</code>,
+                        життєвий цикл компонентів і очищення таймерів у <code>useEffect</code>, а також інтеграцію
+                        з бекендом на Node.js і MongoDB через пакетний запит <code>POST /blocks</code>.
+                    </p>
+                    <p><a href="#top">&uarr; На початок сторінки</a></p>
+                </section>
+
+            </td>
+        </tr>
+    </table>
+</section>
 </body>
 </html>
